@@ -3,13 +3,14 @@
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/Selected%20Model-Tuned%20LightGBM-0D9488)
-![Test MAE](https://img.shields.io/badge/28--Day%20Test%20MAE-35.85%20(-43.0%25)-16A34A)
+![Test MAE](https://img.shields.io/badge/28--Day%20Test%20MAE-35.85%20(--43.0%25)-16A34A)
 ![CPU Runtime](https://img.shields.io/badge/Full%20CPU%20Pipeline-4m%2012s-2563EB)
 ![Leakage](https://img.shields.io/badge/Future%20Leakage-Zero%20(11%20PM%20Cutoff)-0F172A)
+[![Demo Video](https://img.shields.io/badge/Demo%20Video-Watch%20on%20YouTube-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Maw_kmqxNQo)
 
 An end-to-end, leakage-proof **24-hour-ahead hourly demand forecasting and plain-language explainability console** built on the official UCI Bike Sharing dataset (Capital Bikeshare, Washington, D.C., 2011–2012). Designed for city bike-share operations staff who need to stage bikes at residential hubs and clear downtown docks **before** demand peaks — backed by exact TreeSHAP attributions, live counterfactual faithfulness verification, and a 6-model multi-paradigm CPU benchmark.
 
-- **🎥 Demo Video (4 min 40 sec, 1080p):** [demo_video.mp4](demo_video.mp4)
+- **🎥 Demo Video (4 min 40 sec, 1080p):** [Watch on YouTube](https://www.youtube.com/watch?v=Maw_kmqxNQo)
 - **📄 Explainability Methodology & Validation Write-Up:** [docs/explanation_method.md](docs/explanation_method.md)
 
 ---
@@ -118,7 +119,7 @@ bike-share-demand-planner/
 ├── docs/
 │   ├── explanation_method.md         # ~1-page technical write-up on explainability, validation & limitations
 │   └── images/                       # Application screenshots embedded in this README
-├── demo_video.mp4                    # 4m 40s 1080p live walkthrough demo video
+├── demo_video.mp4                    # Local copy of the 4m 40s 1080p demo video (also on YouTube)
 ├── pyproject.toml                    # Pytest configuration
 ├── requirements.txt                  # Pinned open-source Python dependencies
 └── README.md                         # Project documentation (this file)
