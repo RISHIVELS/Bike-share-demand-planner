@@ -1,0 +1,20 @@
+{
+  "max_raw_additivity_error": 1.5916157281026244e-12,
+  "max_clipping_reconciliation_error": 0.004362633989330789,
+  "raw_feature_name_violations": 0,
+  "violation_examples": [],
+  "overall_directional_consistency_pct": 81.48,
+  "overall_pearson_r": 0.9403,
+  "weather_concept_validation": {
+    "n_days_tested": 28,
+    "n_active_days": 27,
+    "directional_consistency_pct": 81.48,
+    "pearson_r": 0.9404
+  },
+  "recent_trend_concept_validation": {
+    "n_days_tested": 28,
+    "n_active_days": 0,
+    "directional_consistency_pct": 100.0,
+    "pearson_r": 1.0
+  }
+}

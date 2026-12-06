@@ -1,0 +1,88 @@
+{
+  "test_window": "2012-12-04 to 2012-12-31",
+  "selected_model_key": "lgbm",
+  "selected_model_name": "Tuned LightGBM",
+  "total_pipeline_runtime_sec": 251.97,
+  "models": [
+    {
+      "model_key": "catboost",
+      "model_name": "CatBoost (Symmetric Trees)",
+      "test_mae": 34.576,
+      "test_rmse": 56.448,
+      "runtime_sec": 61.04,
+      "n_obs": 670,
+      "is_selected": false
+    },
+    {
+      "model_key": "lgbm",
+      "model_name": "Tuned LightGBM",
+      "test_mae": 35.85,
+      "test_rmse": 57.759,
+      "runtime_sec": 14.05,
+      "n_obs": 670,
+      "is_selected": true
+    },
+    {
+      "model_key": "chronos_bolt",
+      "model_name": "Chronos-Bolt-Tiny (Pretrained DL)",
+      "test_mae": 39.077,
+      "test_rmse": 62.014,
+      "runtime_sec": 0.8,
+      "n_obs": 670,
+      "is_selected": false
+    },
+    {
+      "model_key": "seq2seq_gru",
+      "model_name": "PyTorch Seq2Seq GRU (DL)",
+      "test_mae": 40.81,
+      "test_rmse": 61.635,
+      "runtime_sec": 51.04,
+      "n_obs": 670,
+      "is_selected": false
+    },
+    {
+      "model_key": "baseline",
+      "model_name": "Seasonal Naive (Last Week)",
+      "test_mae": 62.878,
+      "test_rmse": 110.184,
+      "runtime_sec": 0.15,
+      "n_obs": 670,
+      "is_selected": false
+    },
+    {
+      "model_key": "prophet",
+      "model_name": "Prophet (Additive TS)",
+      "test_mae": 76.911,
+      "test_rmse": 116.177,
+      "runtime_sec": 31.58,
+      "n_obs": 670,
+      "is_selected": false
+    }
+  ],
+  "weather_ablation": [
+    {
+      "regime": "Regime A: Persistence (Yesterday's Weather Only)",
+      "regime_key": "persistence",
+      "mae": 42.867,
+      "rmse": 69.994,
+      "runtime_sec": 9.59,
+      "note": "Zero future info lower bound"
+    },
+    {
+      "regime": "Regime B: Realistic 24h Forecast (Operational Default)",
+      "regime_key": "forecast",
+      "mae": 35.85,
+      "rmse": 57.759,
+      "runtime_sec": 14.05,
+      "note": "NOAA-calibrated forecast error"
+    },
+    {
+      "regime": "Regime C: Oracle Observed Weather (Reference Only)",
+      "regime_key": "oracle",
+      "mae": 32.703,
+      "rmse": 53.019,
+      "runtime_sec": 9.27,
+      "note": "Non-operational upper bound"
+    }
+  ]
+}

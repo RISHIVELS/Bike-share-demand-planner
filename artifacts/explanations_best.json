@@ -1,0 +1,2014 @@
+[
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-04",
+    "weather_brief": "19 deg C, 72% humidity, Cloudy / Misty (3h wet weather)",
+    "predicted_total": 6373,
+    "typical_total": 4836,
+    "delta_vs_typical": 1537,
+    "clipping_floor_adj_delta": -1.23,
+    "max_additivity_error": 8.029132914089132e-13,
+    "day_summary": "For Tuesday, Dec 04, 2012, the model forecasts **6,373 total rentals**, which is **1,537 more** than a typical recent Tuesday (4,836 rentals across Nov 06, Nov 13, Nov 20, Nov 27).",
+    "driver_bullets": [
+      "Milder temperatures offsetting brief wet weather (19 deg C, 3h rain): +1,402 rentals",
+      "Multi-month ridership growth trend: +136 rentals",
+      "Weekday commuter schedule: -69 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: +69 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": 1402.478259204639,
+      "Schedule & Calendar": -68.8207959404468,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": 68.64919138742832,
+      "Overall Ridership Level": 135.77096089941753
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Light rain or snow is expected during 3 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 3
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 734,
+        "typical_rentals": 546,
+        "delta_vs_typical": 189,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Tuesday at 5:00 PM to about 546 rentals (+346 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 189 rentals higher than typical: Weather forecast (21 deg C, clear, 63% humidity, 12 km/h wind) (+114); Weekday commuter schedule (+59).",
+        "full_text": "Weekday evening commute rush pushes a typical Tuesday at 5:00 PM to about 546 rentals (+346 from schedule timing vs. an average hour). Tomorrow is 189 rentals higher than typical: Weather forecast (21 deg C, clear, 63% humidity, 12 km/h wind) (+114); Weekday commuter schedule (+59)."
+      },
+      {
+        "rank": 2,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 664,
+        "typical_rentals": 540,
+        "delta_vs_typical": 124,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Tuesday at 8:00 AM to about 540 rentals (+339 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 124 rentals higher than typical: Weather forecast (18 deg C, cloudy / misty, 87% humidity, 3 km/h wind) (+90); Weekday commuter schedule (+20).",
+        "full_text": "Weekday morning commute rush pushes a typical Tuesday at 8:00 AM to about 540 rentals (+339 from schedule timing vs. an average hour). Tomorrow is 124 rentals higher than typical: Weather forecast (18 deg C, cloudy / misty, 87% humidity, 3 km/h wind) (+90); Weekday commuter schedule (+20)."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 647,
+        "typical_rentals": 513,
+        "delta_vs_typical": 134,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Tuesday at 6:00 PM to about 513 rentals (+321 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 134 rentals higher than typical: Weather forecast (20 deg C, clear, 53% humidity, 12 km/h wind) (+89); Weekday commuter schedule (+37).",
+        "full_text": "Weekday evening commute rush pushes a typical Tuesday at 6:00 PM to about 513 rentals (+321 from schedule timing vs. an average hour). Tomorrow is 134 rentals higher than typical: Weather forecast (20 deg C, clear, 53% humidity, 12 km/h wind) (+89); Weekday commuter schedule (+37)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~664 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~734 rentals/hr). Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-05",
+    "weather_brief": "19 deg C, 48% humidity, Cloudy / Misty",
+    "predicted_total": 6533,
+    "typical_total": 5428,
+    "delta_vs_typical": 1105,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 1.5916157281026244e-12,
+    "day_summary": "For Wednesday, Dec 05, 2012, the model forecasts **6,533 total rentals**, which is **1,105 more** than a typical recent Wednesday (5,428 rentals across Nov 07, Nov 14, Nov 28, Oct 31).",
+    "driver_bullets": [
+      "Warmer weather forecast (19 deg C vs. 12 deg C typical): +1,154 rentals",
+      "Multi-month ridership growth trend: +131 rentals",
+      "Weekday commuter schedule: -117 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: -64 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": 1154.4507803927572,
+      "Schedule & Calendar": -117.24003359631163,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -63.565677066364856,
+      "Overall Ridership Level": 131.4047248221062
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Light rain or snow is expected during 2 hour(s) of the day.",
+        "Unusually strong wind gusts are in the forecast."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 733,
+        "typical_rentals": 595,
+        "delta_vs_typical": 138,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Wednesday at 5:00 PM to about 595 rentals (+362 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 138 rentals higher than typical: Weather forecast (19 deg C, clear, 41% humidity, 9 km/h wind) (+92); Weekday commuter schedule (+36).",
+        "full_text": "Weekday evening commute rush pushes a typical Wednesday at 5:00 PM to about 595 rentals (+362 from schedule timing vs. an average hour). Tomorrow is 138 rentals higher than typical: Weather forecast (19 deg C, clear, 41% humidity, 9 km/h wind) (+92); Weekday commuter schedule (+36)."
+      },
+      {
+        "rank": 2,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 708,
+        "typical_rentals": 642,
+        "delta_vs_typical": 66,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Wednesday at 8:00 AM to about 642 rentals (+370 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 66 rentals higher than typical: Weather forecast (20 deg C, cloudy / misty, 44% humidity, 17 km/h wind) (+61); Multi-month ridership growth trend (+10).",
+        "full_text": "Weekday morning commute rush pushes a typical Wednesday at 8:00 AM to about 642 rentals (+370 from schedule timing vs. an average hour). Tomorrow is 66 rentals higher than typical: Weather forecast (20 deg C, cloudy / misty, 44% humidity, 17 km/h wind) (+61); Multi-month ridership growth trend (+10)."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 672,
+        "typical_rentals": 572,
+        "delta_vs_typical": 100,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Wednesday at 6:00 PM to about 572 rentals (+342 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 100 rentals higher than typical: Weather forecast (18 deg C, cloudy / misty, 39% humidity, 44 km/h wind) (+58); Weekday commuter schedule (+26).",
+        "full_text": "Weekday evening commute rush pushes a typical Wednesday at 6:00 PM to about 572 rentals (+342 from schedule timing vs. an average hour). Tomorrow is 100 rentals higher than typical: Weather forecast (18 deg C, cloudy / misty, 39% humidity, 44 km/h wind) (+58); Weekday commuter schedule (+26)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~708 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~733 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-06",
+    "weather_brief": "10 deg C, 49% humidity, Cloudy / Misty",
+    "predicted_total": 5175,
+    "typical_total": 5451,
+    "delta_vs_typical": -276,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 1.1368683772161603e-12,
+    "day_summary": "For Thursday, Dec 06, 2012, the model forecasts **5,175 total rentals**, which is **276 fewer** than a typical recent Thursday (5,451 rentals across Nov 01, Nov 08, Nov 15, Nov 29).",
+    "driver_bullets": [
+      "Late-year seasonal trend adjustment: -195 rentals",
+      "Colder weather forecast (10 deg C vs. 14 deg C typical): -137 rentals",
+      "Weekday commuter schedule: +69 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: -14 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -136.74192868177542,
+      "Schedule & Calendar": 69.46698923509553,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -13.751345301470804,
+      "Overall Ridership Level": -194.52412832575286
+    },
+    "confidence": {
+      "level": "High",
+      "reasons": [
+        "Normal calendar day with typical seasonal weather and steady recent ridership patterns."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 0
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 635,
+        "typical_rentals": 637,
+        "delta_vs_typical": -3,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Thursday at 8:00 AM to about 637 rentals (+365 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow's 8:00 AM closely matches that typical level.",
+        "full_text": "Weekday morning commute rush pushes a typical Thursday at 8:00 AM to about 637 rentals (+365 from schedule timing vs. an average hour). Tomorrow's 8:00 AM closely matches that typical level."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 570,
+        "typical_rentals": 573,
+        "delta_vs_typical": -3,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Thursday at 5:00 PM to about 573 rentals (+348 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow's 5:00 PM closely matches that typical level.",
+        "full_text": "Weekday evening commute rush pushes a typical Thursday at 5:00 PM to about 573 rentals (+348 from schedule timing vs. an average hour). Tomorrow's 5:00 PM closely matches that typical level."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 542,
+        "typical_rentals": 565,
+        "delta_vs_typical": -23,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Thursday at 6:00 PM to about 565 rentals (+326 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 23 rentals lower than typical: Weather forecast (11 deg C, cloudy / misty, 38% humidity, 17 km/h wind) (-19); Late-year seasonal trend adjustment (-9).",
+        "full_text": "Weekday evening commute rush pushes a typical Thursday at 6:00 PM to about 565 rentals (+326 from schedule timing vs. an average hour). Tomorrow is 23 rentals lower than typical: Weather forecast (11 deg C, cloudy / misty, 38% humidity, 17 km/h wind) (-19); Late-year seasonal trend adjustment (-9)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~635 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~570 rentals/hr)."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-07",
+    "weather_brief": "12 deg C, 81% humidity, Cloudy / Misty",
+    "predicted_total": 5662,
+    "typical_total": 5485,
+    "delta_vs_typical": 176,
+    "clipping_floor_adj_delta": -35.44,
+    "max_additivity_error": 1.4779288903810084e-12,
+    "day_summary": "For Friday, Dec 07, 2012, the model forecasts **5,662 total rentals**, which is **176 more** than a typical recent Friday (5,485 rentals across Nov 09, Nov 16, Nov 23, Nov 30).",
+    "driver_bullets": [
+      "Late-autumn / winter daylight and seasonal calendar effects: +335 rentals",
+      "Forecasted weather conditions (12 deg C, 81% humidity, Cloudy / Misty): -241 rentals",
+      "Weekday commuter schedule: +71 rentals",
+      "Multi-month ridership growth trend: +48 rentals",
+      "Overnight non-negative demand floor adjustment: -35 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -241.19189794213543,
+      "Schedule & Calendar": 71.01729700716386,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": 334.5180349647708,
+      "Overall Ridership Level": 47.542849933436095
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Light rain or snow is expected during 2 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 620,
+        "typical_rentals": 580,
+        "delta_vs_typical": 40,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Friday at 8:00 AM to about 580 rentals (+338 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 40 rentals higher than typical: Late-autumn / winter daylight and seasonal calendar effects (+16); Weekday commuter schedule (+13).",
+        "full_text": "Weekday morning commute rush pushes a typical Friday at 8:00 AM to about 580 rentals (+338 from schedule timing vs. an average hour). Tomorrow is 40 rentals higher than typical: Late-autumn / winter daylight and seasonal calendar effects (+16); Weekday commuter schedule (+13)."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 558,
+        "typical_rentals": 551,
+        "delta_vs_typical": 8,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Friday at 5:00 PM to about 551 rentals (+319 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 8 rentals higher than typical: Late-autumn / winter daylight and seasonal calendar effects (+22); Weather forecast (14 deg C, cloudy / misty, 77% humidity, 0 km/h wind) (-18).",
+        "full_text": "Weekday evening commute rush pushes a typical Friday at 5:00 PM to about 551 rentals (+319 from schedule timing vs. an average hour). Tomorrow is 8 rentals higher than typical: Late-autumn / winter daylight and seasonal calendar effects (+22); Weather forecast (14 deg C, cloudy / misty, 77% humidity, 0 km/h wind) (-18)."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 508,
+        "typical_rentals": 475,
+        "delta_vs_typical": 33,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Friday at 6:00 PM to about 475 rentals (+261 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 33 rentals higher than typical: Late-autumn / winter daylight and seasonal calendar effects (+24); Weekday commuter schedule (+8).",
+        "full_text": "Weekday evening commute rush pushes a typical Friday at 6:00 PM to about 475 rentals (+261 from schedule timing vs. an average hour). Tomorrow is 33 rentals higher than typical: Late-autumn / winter daylight and seasonal calendar effects (+24); Weekday commuter schedule (+8)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~620 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~558 rentals/hr). Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-08",
+    "weather_brief": "16 deg C, 85% humidity, Cloudy / Misty (4h wet weather)",
+    "predicted_total": 5040,
+    "typical_total": 4617,
+    "delta_vs_typical": 422,
+    "clipping_floor_adj_delta": -18.71,
+    "max_additivity_error": 9.094947017729282e-13,
+    "day_summary": "For Saturday, Dec 08, 2012, the model forecasts **5,040 total rentals**, which is **422 more** than a typical recent Saturday (4,617 rentals across Dec 01, Nov 03, Nov 17, Nov 24).",
+    "driver_bullets": [
+      "Late-autumn / winter daylight and seasonal calendar effects: +278 rentals",
+      "Milder temperatures offsetting brief wet weather (16 deg C, 4h rain): +200 rentals",
+      "Late-year seasonal trend adjustment: -71 rentals",
+      "Weekend leisure schedule: +34 rentals",
+      "Overnight non-negative demand floor adjustment: -19 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": 199.94586534285204,
+      "Schedule & Calendar": 34.03895579135546,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": 278.2596823362026,
+      "Overall Ridership Level": -71.18862702823986
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (4 hours of rain or snow), which causes sharp, hard-to-time ridership drops."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 4
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 15,
+        "hour_label": "3:00 PM",
+        "expected_rentals": 485,
+        "typical_rentals": 425,
+        "delta_vs_typical": 60,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Saturday at 3:00 PM to about 425 rentals (+195 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 60 rentals higher than typical: Weather forecast (19 deg C, clear, 76% humidity, 14 km/h wind) (+33); Weekend leisure schedule (+15).",
+        "full_text": "Weekend midday leisure riding pushes a typical Saturday at 3:00 PM to about 425 rentals (+195 from schedule timing vs. an average hour). Tomorrow is 60 rentals higher than typical: Weather forecast (19 deg C, clear, 76% humidity, 14 km/h wind) (+33); Weekend leisure schedule (+15)."
+      },
+      {
+        "rank": 2,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 472,
+        "typical_rentals": 426,
+        "delta_vs_typical": 46,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Saturday at 1:00 PM to about 426 rentals (+203 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 46 rentals higher than typical: Weather forecast (18 deg C, cloudy / misty, 72% humidity, 16 km/h wind) (+24); Weekend leisure schedule (+12).",
+        "full_text": "Weekend midday leisure riding pushes a typical Saturday at 1:00 PM to about 426 rentals (+203 from schedule timing vs. an average hour). Tomorrow is 46 rentals higher than typical: Weather forecast (18 deg C, cloudy / misty, 72% humidity, 16 km/h wind) (+24); Weekend leisure schedule (+12)."
+      },
+      {
+        "rank": 3,
+        "hour": 16,
+        "hour_label": "4:00 PM",
+        "expected_rentals": 456,
+        "typical_rentals": 371,
+        "delta_vs_typical": 85,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Saturday at 4:00 PM to about 371 rentals (+166 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 85 rentals higher than typical: Weather forecast (19 deg C, clear, 72% humidity, 16 km/h wind) (+47); Weekend leisure schedule (+19).",
+        "full_text": "Weekend midday leisure riding pushes a typical Saturday at 4:00 PM to about 371 rentals (+166 from schedule timing vs. an average hour). Tomorrow is 85 rentals higher than typical: Weather forecast (19 deg C, clear, 72% humidity, 16 km/h wind) (+47); Weekend leisure schedule (+19)."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 3:00 PM (~485 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 12:00 PM. Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-09",
+    "weather_brief": "16 deg C, 86% humidity, Light Rain / Snow (12h wet weather)",
+    "predicted_total": 3362,
+    "typical_total": 4214,
+    "delta_vs_typical": -852,
+    "clipping_floor_adj_delta": 20.95,
+    "max_additivity_error": 8.526512829121202e-13,
+    "day_summary": "For Sunday, Dec 09, 2012, the model forecasts **3,362 total rentals**, which is **852 fewer** than a typical recent Sunday (4,214 rentals across Dec 02, Nov 04, Nov 18, Nov 25).",
+    "driver_bullets": [
+      "Wet weather forecast (16 deg C with 12h of rain or snow): -1,173 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: +260 rentals",
+      "Weekend leisure schedule: +85 rentals",
+      "Late-year seasonal trend adjustment: -46 rentals",
+      "Overnight non-negative demand floor adjustment: +21 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -1172.8341314953384,
+      "Schedule & Calendar": 85.4358253378307,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": 259.8423367493167,
+      "Overall Ridership Level": -45.615181156427
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (12 hours of rain or snow), which causes sharp, hard-to-time ridership drops."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 12
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 12,
+        "hour_label": "12:00 PM",
+        "expected_rentals": 346,
+        "typical_rentals": 402,
+        "delta_vs_typical": -57,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Sunday at 12:00 PM to about 402 rentals (+195 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 57 rentals lower than typical: Weather forecast (16 deg C, cloudy / misty, 77% humidity, 19 km/h wind) (-45); Weekend leisure schedule (-21).",
+        "full_text": "Weekend midday leisure riding pushes a typical Sunday at 12:00 PM to about 402 rentals (+195 from schedule timing vs. an average hour). Tomorrow is 57 rentals lower than typical: Weather forecast (16 deg C, cloudy / misty, 77% humidity, 19 km/h wind) (-45); Weekend leisure schedule (-21)."
+      },
+      {
+        "rank": 2,
+        "hour": 14,
+        "hour_label": "2:00 PM",
+        "expected_rentals": 335,
+        "typical_rentals": 426,
+        "delta_vs_typical": -91,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Sunday at 2:00 PM to about 426 rentals (+193 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 91 rentals lower than typical: Weather forecast (15 deg C, cloudy / misty, 80% humidity, 17 km/h wind) (-72); Weekend leisure schedule (-35).",
+        "full_text": "Weekend midday leisure riding pushes a typical Sunday at 2:00 PM to about 426 rentals (+193 from schedule timing vs. an average hour). Tomorrow is 91 rentals lower than typical: Weather forecast (15 deg C, cloudy / misty, 80% humidity, 17 km/h wind) (-72); Weekend leisure schedule (-35)."
+      },
+      {
+        "rank": 3,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 324,
+        "typical_rentals": 405,
+        "delta_vs_typical": -81,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Sunday at 1:00 PM to about 405 rentals (+191 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 81 rentals lower than typical: Weather forecast (16 deg C, cloudy / misty, 80% humidity, 20 km/h wind) (-60); Weekend leisure schedule (-32).",
+        "full_text": "Weekend midday leisure riding pushes a typical Sunday at 1:00 PM to about 405 rentals (+191 from schedule timing vs. an average hour). Tomorrow is 81 rentals lower than typical: Weather forecast (16 deg C, cloudy / misty, 80% humidity, 20 km/h wind) (-60); Weekend leisure schedule (-32)."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 12:00 PM (~346 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 11:00 AM. Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-10",
+    "weather_brief": "19 deg C, 94% humidity, Cloudy / Misty (5h wet weather)",
+    "predicted_total": 5277,
+    "typical_total": 5508,
+    "delta_vs_typical": -231,
+    "clipping_floor_adj_delta": 16.82,
+    "max_additivity_error": 6.821210263296962e-13,
+    "day_summary": "For Monday, Dec 10, 2012, the model forecasts **5,277 total rentals**, which is **231 fewer** than a typical recent Monday (5,508 rentals across Dec 03, Nov 05, Nov 19, Nov 26).",
+    "driver_bullets": [
+      "Late-autumn / winter daylight and seasonal calendar effects: +273 rentals",
+      "Wet weather forecast (19 deg C with 5h of rain or snow): -270 rentals",
+      "Late-year seasonal trend adjustment: -128 rentals",
+      "Weekday commuter schedule: -123 rentals",
+      "Overnight non-negative demand floor adjustment: +17 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -269.9095220219675,
+      "Schedule & Calendar": -123.33435746541497,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": 273.27878700728684,
+      "Overall Ridership Level": -127.62795659291413
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (5 hours of rain or snow), which causes sharp, hard-to-time ridership drops."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 5
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 640,
+        "typical_rentals": 624,
+        "delta_vs_typical": 17,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Monday at 5:00 PM to about 624 rentals (+367 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 17 rentals higher than typical: Late-autumn / winter daylight and seasonal calendar effects (+24); Weather forecast (20 deg C, cloudy / misty, 88% humidity, 17 km/h wind) (-7).",
+        "full_text": "Weekday evening commute rush pushes a typical Monday at 5:00 PM to about 624 rentals (+367 from schedule timing vs. an average hour). Tomorrow is 17 rentals higher than typical: Late-autumn / winter daylight and seasonal calendar effects (+24); Weather forecast (20 deg C, cloudy / misty, 88% humidity, 17 km/h wind) (-7)."
+      },
+      {
+        "rank": 2,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 615,
+        "typical_rentals": 651,
+        "delta_vs_typical": -36,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Monday at 8:00 AM to about 651 rentals (+364 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 36 rentals lower than typical: Weekday commuter schedule (-26); Weather forecast (18 deg C, cloudy / misty, 99% humidity, 19 km/h wind) (-11).",
+        "full_text": "Weekday morning commute rush pushes a typical Monday at 8:00 AM to about 651 rentals (+364 from schedule timing vs. an average hour). Tomorrow is 36 rentals lower than typical: Weekday commuter schedule (-26); Weather forecast (18 deg C, cloudy / misty, 99% humidity, 19 km/h wind) (-11)."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 598,
+        "typical_rentals": 580,
+        "delta_vs_typical": 18,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Monday at 6:00 PM to about 580 rentals (+340 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 18 rentals higher than typical: Late-autumn / winter daylight and seasonal calendar effects (+25); Weather forecast (19 deg C, cloudy / misty, 95% humidity, 21 km/h wind) (-6).",
+        "full_text": "Weekday evening commute rush pushes a typical Monday at 6:00 PM to about 580 rentals (+340 from schedule timing vs. an average hour). Tomorrow is 18 rentals higher than typical: Late-autumn / winter daylight and seasonal calendar effects (+25); Weather forecast (19 deg C, cloudy / misty, 95% humidity, 21 km/h wind) (-6)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~615 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~640 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-11",
+    "weather_brief": "14 deg C, 58% humidity, Cloudy / Misty (4h wet weather)",
+    "predicted_total": 5194,
+    "typical_total": 5077,
+    "delta_vs_typical": 116,
+    "clipping_floor_adj_delta": -3.36,
+    "max_additivity_error": 1.2505552149377763e-12,
+    "day_summary": "For Tuesday, Dec 11, 2012, the model forecasts **5,194 total rentals**, which is **116 more** than a typical recent Tuesday (5,077 rentals across Dec 04, Nov 13, Nov 20, Nov 27).",
+    "driver_bullets": [
+      "Milder temperatures offsetting brief wet weather (14 deg C, 4h rain): +167 rentals",
+      "Late-year seasonal trend adjustment: -153 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: +83 rentals",
+      "Weekday commuter schedule: +22 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": 167.20442330900764,
+      "Schedule & Calendar": 22.073517101752373,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": 83.13322165858469,
+      "Overall Ridership Level": -152.5556227712714
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (4 hours of rain or snow), which causes sharp, hard-to-time ridership drops."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 4
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 611,
+        "typical_rentals": 542,
+        "delta_vs_typical": 70,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Tuesday at 8:00 AM to about 542 rentals (+332 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 70 rentals higher than typical: Weather forecast (14 deg C, cloudy / misty, 61% humidity, 25 km/h wind) (+49); Weekday commuter schedule (+23).",
+        "full_text": "Weekday morning commute rush pushes a typical Tuesday at 8:00 AM to about 542 rentals (+332 from schedule timing vs. an average hour). Tomorrow is 70 rentals higher than typical: Weather forecast (14 deg C, cloudy / misty, 61% humidity, 25 km/h wind) (+49); Weekday commuter schedule (+23)."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 577,
+        "typical_rentals": 583,
+        "delta_vs_typical": -5,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Tuesday at 5:00 PM to about 583 rentals (+353 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 5 rentals lower than typical: Weather forecast (13 deg C, clear, 54% humidity, 25 km/h wind) (-8); Late-year seasonal trend adjustment (-4).",
+        "full_text": "Weekday evening commute rush pushes a typical Tuesday at 5:00 PM to about 583 rentals (+353 from schedule timing vs. an average hour). Tomorrow is 5 rentals lower than typical: Weather forecast (13 deg C, clear, 54% humidity, 25 km/h wind) (-8); Late-year seasonal trend adjustment (-4)."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 555,
+        "typical_rentals": 551,
+        "delta_vs_typical": 4,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Tuesday at 6:00 PM to about 551 rentals (+327 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow's 6:00 PM closely matches that typical level.",
+        "full_text": "Weekday evening commute rush pushes a typical Tuesday at 6:00 PM to about 551 rentals (+327 from schedule timing vs. an average hour). Tomorrow's 6:00 PM closely matches that typical level."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~611 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~577 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-12",
+    "weather_brief": "13 deg C, 51% humidity, Cloudy / Misty",
+    "predicted_total": 5344,
+    "typical_total": 5519,
+    "delta_vs_typical": -175,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 5.400124791776761e-13,
+    "day_summary": "For Wednesday, Dec 12, 2012, the model forecasts **5,344 total rentals**, which is **175 fewer** than a typical recent Wednesday (5,519 rentals across Dec 05, Nov 07, Nov 14, Nov 28).",
+    "driver_bullets": [
+      "Late-year seasonal trend adjustment: -159 rentals",
+      "Forecasted weather conditions (13 deg C, 51% humidity, Cloudy / Misty): -146 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: +74 rentals",
+      "Weekday commuter schedule: +56 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -145.90270484962764,
+      "Schedule & Calendar": 56.03156820034792,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": 73.8378953856728,
+      "Overall Ridership Level": -158.8195912131411
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Light rain or snow is expected during 2 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 621,
+        "typical_rentals": 651,
+        "delta_vs_typical": -30,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Wednesday at 8:00 AM to about 651 rentals (+366 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 30 rentals lower than typical: Weather forecast (11 deg C, cloudy / misty, 59% humidity, 6 km/h wind) (-16); Late-year seasonal trend adjustment (-13).",
+        "full_text": "Weekday morning commute rush pushes a typical Wednesday at 8:00 AM to about 651 rentals (+366 from schedule timing vs. an average hour). Tomorrow is 30 rentals lower than typical: Weather forecast (11 deg C, cloudy / misty, 59% humidity, 6 km/h wind) (-16); Late-year seasonal trend adjustment (-13)."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 606,
+        "typical_rentals": 613,
+        "delta_vs_typical": -6,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Wednesday at 5:00 PM to about 613 rentals (+369 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 6 rentals lower than typical: Weather forecast (14 deg C, cloudy / misty, 55% humidity, 13 km/h wind) (-10); Late-autumn / winter daylight and seasonal calendar effects (+5).",
+        "full_text": "Weekday evening commute rush pushes a typical Wednesday at 5:00 PM to about 613 rentals (+369 from schedule timing vs. an average hour). Tomorrow is 6 rentals lower than typical: Weather forecast (14 deg C, cloudy / misty, 55% humidity, 13 km/h wind) (-10); Late-autumn / winter daylight and seasonal calendar effects (+5)."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 583,
+        "typical_rentals": 568,
+        "delta_vs_typical": 15,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Wednesday at 6:00 PM to about 568 rentals (+338 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 15 rentals higher than typical: Late-autumn / winter daylight and seasonal calendar effects (+8); Weather forecast (15 deg C, cloudy / misty, 45% humidity, 14 km/h wind) (+7).",
+        "full_text": "Weekday evening commute rush pushes a typical Wednesday at 6:00 PM to about 568 rentals (+338 from schedule timing vs. an average hour). Tomorrow is 15 rentals higher than typical: Late-autumn / winter daylight and seasonal calendar effects (+8); Weather forecast (15 deg C, cloudy / misty, 45% humidity, 14 km/h wind) (+7)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~621 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~606 rentals/hr). Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-13",
+    "weather_brief": "11 deg C, 46% humidity, Cloudy / Misty",
+    "predicted_total": 5338,
+    "typical_total": 5378,
+    "delta_vs_typical": -40,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 1.3642420526593924e-12,
+    "day_summary": "For Thursday, Dec 13, 2012, the model forecasts **5,338 total rentals**, which is **40 fewer** than a typical recent Thursday (5,378 rentals across Dec 06, Nov 08, Nov 15, Nov 29).",
+    "driver_bullets": [
+      "Late-year seasonal trend adjustment: -112 rentals",
+      "Weekday commuter schedule: +48 rentals",
+      "Forecasted weather conditions (11 deg C, 46% humidity, Cloudy / Misty): +44 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: -20 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": 44.136036155044934,
+      "Schedule & Calendar": 48.48764876525864,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -20.134966132833643,
+      "Overall Ridership Level": -112.36236838001594
+    },
+    "confidence": {
+      "level": "High",
+      "reasons": [
+        "Normal calendar day with typical seasonal weather and steady recent ridership patterns."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 0
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 641,
+        "typical_rentals": 637,
+        "delta_vs_typical": 4,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Thursday at 8:00 AM to about 637 rentals (+368 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow's 8:00 AM closely matches that typical level.",
+        "full_text": "Weekday morning commute rush pushes a typical Thursday at 8:00 AM to about 637 rentals (+368 from schedule timing vs. an average hour). Tomorrow's 8:00 AM closely matches that typical level."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 599,
+        "typical_rentals": 594,
+        "delta_vs_typical": 5,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Thursday at 5:00 PM to about 594 rentals (+362 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow's 5:00 PM closely matches that typical level.",
+        "full_text": "Weekday evening commute rush pushes a typical Thursday at 5:00 PM to about 594 rentals (+362 from schedule timing vs. an average hour). Tomorrow's 5:00 PM closely matches that typical level."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 555,
+        "typical_rentals": 557,
+        "delta_vs_typical": -2,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Thursday at 6:00 PM to about 557 rentals (+332 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow's 6:00 PM closely matches that typical level.",
+        "full_text": "Weekday evening commute rush pushes a typical Thursday at 6:00 PM to about 557 rentals (+332 from schedule timing vs. an average hour). Tomorrow's 6:00 PM closely matches that typical level."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~641 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~599 rentals/hr)."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-14",
+    "weather_brief": "12 deg C, 62% humidity, Clear",
+    "predicted_total": 5437,
+    "typical_total": 5207,
+    "delta_vs_typical": 230,
+    "clipping_floor_adj_delta": -29.01,
+    "max_additivity_error": 5.258016244624741e-13,
+    "day_summary": "For Friday, Dec 14, 2012, the model forecasts **5,437 total rentals**, which is **230 more** than a typical recent Friday (5,207 rentals across Dec 07, Nov 16, Nov 23, Nov 30).",
+    "driver_bullets": [
+      "Late-autumn / winter daylight and seasonal calendar effects: +116 rentals",
+      "Multi-month ridership growth trend: +101 rentals",
+      "Weekday commuter schedule: +33 rentals",
+      "Forecasted weather conditions (12 deg C, 62% humidity, Clear): +9 rentals",
+      "Overnight non-negative demand floor adjustment: -29 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": 8.877673254650166,
+      "Schedule & Calendar": 32.6685840640156,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": 115.62894269398097,
+      "Overall Ridership Level": 101.35677065649122
+    },
+    "confidence": {
+      "level": "High",
+      "reasons": [
+        "Normal calendar day with typical seasonal weather and steady recent ridership patterns."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 0
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 593,
+        "typical_rentals": 564,
+        "delta_vs_typical": 29,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Friday at 8:00 AM to about 564 rentals (+342 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 29 rentals higher than typical: Weather forecast (9 deg C, clear, 69% humidity, 3 km/h wind) (+13); Multi-month ridership growth trend (+8).",
+        "full_text": "Weekday morning commute rush pushes a typical Friday at 8:00 AM to about 564 rentals (+342 from schedule timing vs. an average hour). Tomorrow is 29 rentals higher than typical: Weather forecast (9 deg C, clear, 69% humidity, 3 km/h wind) (+13); Multi-month ridership growth trend (+8)."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 580,
+        "typical_rentals": 550,
+        "delta_vs_typical": 30,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Friday at 5:00 PM to about 550 rentals (+329 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 30 rentals higher than typical: Multi-month ridership growth trend (+12); Weekday commuter schedule (+12).",
+        "full_text": "Weekday evening commute rush pushes a typical Friday at 5:00 PM to about 550 rentals (+329 from schedule timing vs. an average hour). Tomorrow is 30 rentals higher than typical: Multi-month ridership growth trend (+12); Weekday commuter schedule (+12)."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 525,
+        "typical_rentals": 480,
+        "delta_vs_typical": 44,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Friday at 6:00 PM to about 480 rentals (+271 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 44 rentals higher than typical: Weekday commuter schedule (+17); Weather forecast (15 deg C, clear, 44% humidity, 8 km/h wind) (+11).",
+        "full_text": "Weekday evening commute rush pushes a typical Friday at 6:00 PM to about 480 rentals (+271 from schedule timing vs. an average hour). Tomorrow is 44 rentals higher than typical: Weekday commuter schedule (+17); Weather forecast (15 deg C, clear, 44% humidity, 8 km/h wind) (+11)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~593 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~580 rentals/hr)."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-15",
+    "weather_brief": "13 deg C, 65% humidity, Cloudy / Misty",
+    "predicted_total": 4811,
+    "typical_total": 4617,
+    "delta_vs_typical": 194,
+    "clipping_floor_adj_delta": -19.2,
+    "max_additivity_error": 8.526512829121202e-13,
+    "day_summary": "For Saturday, Dec 15, 2012, the model forecasts **4,811 total rentals**, which is **194 more** than a typical recent Saturday (4,617 rentals across Dec 01, Dec 08, Nov 17, Nov 24).",
+    "driver_bullets": [
+      "Multi-month ridership growth trend: +72 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: +69 rentals",
+      "Forecasted weather conditions (13 deg C, 65% humidity, Cloudy / Misty): +37 rentals",
+      "Weekend leisure schedule: +35 rentals",
+      "Overnight non-negative demand floor adjustment: -19 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": 36.90087407604115,
+      "Schedule & Calendar": 34.561026788950514,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": 69.29910647302128,
+      "Overall Ridership Level": 72.4498218460653
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Light rain or snow is expected during 2 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 443,
+        "typical_rentals": 457,
+        "delta_vs_typical": -14,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Saturday at 1:00 PM to about 457 rentals (+221 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 14 rentals lower than typical: Weekend leisure schedule (-9); Weather forecast (17 deg C, clear, 52% humidity, 19 km/h wind) (-8).",
+        "full_text": "Weekend midday leisure riding pushes a typical Saturday at 1:00 PM to about 457 rentals (+221 from schedule timing vs. an average hour). Tomorrow is 14 rentals lower than typical: Weekend leisure schedule (-9); Weather forecast (17 deg C, clear, 52% humidity, 19 km/h wind) (-8)."
+      },
+      {
+        "rank": 2,
+        "hour": 12,
+        "hour_label": "12:00 PM",
+        "expected_rentals": 433,
+        "typical_rentals": 411,
+        "delta_vs_typical": 23,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Saturday at 12:00 PM to about 411 rentals (+207 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 23 rentals higher than typical: Weather forecast (16 deg C, clear, 49% humidity, 6 km/h wind) (+18).",
+        "full_text": "Weekend midday leisure riding pushes a typical Saturday at 12:00 PM to about 411 rentals (+207 from schedule timing vs. an average hour). Tomorrow is 23 rentals higher than typical: Weather forecast (16 deg C, clear, 49% humidity, 6 km/h wind) (+18)."
+      },
+      {
+        "rank": 3,
+        "hour": 14,
+        "hour_label": "2:00 PM",
+        "expected_rentals": 424,
+        "typical_rentals": 414,
+        "delta_vs_typical": 10,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Saturday at 2:00 PM to about 414 rentals (+200 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 10 rentals higher than typical: Weather forecast (15 deg C, cloudy / misty, 51% humidity, 8 km/h wind) (+4); Late-autumn / winter daylight and seasonal calendar effects (+4).",
+        "full_text": "Weekend midday leisure riding pushes a typical Saturday at 2:00 PM to about 414 rentals (+200 from schedule timing vs. an average hour). Tomorrow is 10 rentals higher than typical: Weather forecast (15 deg C, cloudy / misty, 51% humidity, 8 km/h wind) (+4); Late-autumn / winter daylight and seasonal calendar effects (+4)."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 1:00 PM (~443 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 11:00 AM. Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-16",
+    "weather_brief": "13 deg C, 83% humidity, Cloudy / Misty",
+    "predicted_total": 4355,
+    "typical_total": 3767,
+    "delta_vs_typical": 588,
+    "clipping_floor_adj_delta": -21.89,
+    "max_additivity_error": 5.400124791776761e-13,
+    "day_summary": "For Sunday, Dec 16, 2012, the model forecasts **4,355 total rentals**, which is **588 more** than a typical recent Sunday (3,767 rentals across Dec 02, Dec 09, Nov 18, Nov 25).",
+    "driver_bullets": [
+      "Forecasted weather conditions (13 deg C, 83% humidity, Cloudy / Misty): +339 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: +201 rentals",
+      "Multi-month ridership growth trend: +69 rentals",
+      "Overnight non-negative demand floor adjustment: -22 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": 339.12163226990947,
+      "Schedule & Calendar": 1.0958898845179519,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": 200.77860773753616,
+      "Overall Ridership Level": 68.67380587793639
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Light rain or snow is expected during 2 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 12,
+        "hour_label": "12:00 PM",
+        "expected_rentals": 425,
+        "typical_rentals": 357,
+        "delta_vs_typical": 68,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Sunday at 12:00 PM to about 357 rentals (+176 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 68 rentals higher than typical: Weather forecast (15 deg C, cloudy / misty, 86% humidity, 12 km/h wind) (+33); Weekend leisure schedule (+17).",
+        "full_text": "Weekend midday leisure riding pushes a typical Sunday at 12:00 PM to about 357 rentals (+176 from schedule timing vs. an average hour). Tomorrow is 68 rentals higher than typical: Weather forecast (15 deg C, cloudy / misty, 86% humidity, 12 km/h wind) (+33); Weekend leisure schedule (+17)."
+      },
+      {
+        "rank": 2,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 408,
+        "typical_rentals": 348,
+        "delta_vs_typical": 59,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Sunday at 1:00 PM to about 348 rentals (+165 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 59 rentals higher than typical: Weather forecast (14 deg C, cloudy / misty, 78% humidity, 20 km/h wind) (+25); Weekend leisure schedule (+18).",
+        "full_text": "Weekend midday leisure riding pushes a typical Sunday at 1:00 PM to about 348 rentals (+165 from schedule timing vs. an average hour). Tomorrow is 59 rentals higher than typical: Weather forecast (14 deg C, cloudy / misty, 78% humidity, 20 km/h wind) (+25); Weekend leisure schedule (+18)."
+      },
+      {
+        "rank": 3,
+        "hour": 14,
+        "hour_label": "2:00 PM",
+        "expected_rentals": 399,
+        "typical_rentals": 378,
+        "delta_vs_typical": 21,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Sunday at 2:00 PM to about 378 rentals (+170 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 21 rentals higher than typical: Late-autumn / winter daylight and seasonal calendar effects (+9); Weekend leisure schedule (+4).",
+        "full_text": "Weekend midday leisure riding pushes a typical Sunday at 2:00 PM to about 378 rentals (+170 from schedule timing vs. an average hour). Tomorrow is 21 rentals higher than typical: Late-autumn / winter daylight and seasonal calendar effects (+9); Weekend leisure schedule (+4)."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 12:00 PM (~425 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 11:00 AM. Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-17",
+    "weather_brief": "14 deg C, 88% humidity, Cloudy / Misty",
+    "predicted_total": 4952,
+    "typical_total": 5458,
+    "delta_vs_typical": -505,
+    "clipping_floor_adj_delta": -0.67,
+    "max_additivity_error": 1.0231815394945443e-12,
+    "day_summary": "For Monday, Dec 17, 2012, the model forecasts **4,952 total rentals**, which is **505 fewer** than a typical recent Monday (5,458 rentals across Dec 03, Dec 10, Nov 19, Nov 26).",
+    "driver_bullets": [
+      "Forecasted weather conditions (14 deg C, 88% humidity, Cloudy / Misty): -363 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: -87 rentals",
+      "Late-year seasonal trend adjustment: -59 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -362.68579274171566,
+      "Schedule & Calendar": 4.155349256350526,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -86.8622092744732,
+      "Overall Ridership Level": -59.36427435332507
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Light rain or snow is expected during 2 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 623,
+        "typical_rentals": 626,
+        "delta_vs_typical": -2,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Monday at 8:00 AM to about 626 rentals (+348 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow's 8:00 AM closely matches that typical level.",
+        "full_text": "Weekday morning commute rush pushes a typical Monday at 8:00 AM to about 626 rentals (+348 from schedule timing vs. an average hour). Tomorrow's 8:00 AM closely matches that typical level."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 533,
+        "typical_rentals": 615,
+        "delta_vs_typical": -82,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Monday at 5:00 PM to about 615 rentals (+361 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 82 rentals lower than typical: Weather forecast (14 deg C, cloudy / misty, 89% humidity, 21 km/h wind) (-50); Weekday commuter schedule (-22).",
+        "full_text": "Weekday evening commute rush pushes a typical Monday at 5:00 PM to about 615 rentals (+361 from schedule timing vs. an average hour). Tomorrow is 82 rentals lower than typical: Weather forecast (14 deg C, cloudy / misty, 89% humidity, 21 km/h wind) (-50); Weekday commuter schedule (-22)."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 525,
+        "typical_rentals": 581,
+        "delta_vs_typical": -56,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Monday at 6:00 PM to about 581 rentals (+338 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 56 rentals lower than typical: Weather forecast (14 deg C, cloudy / misty, 91% humidity, 4 km/h wind) (-32); Weekday commuter schedule (-19).",
+        "full_text": "Weekday evening commute rush pushes a typical Monday at 6:00 PM to about 581 rentals (+338 from schedule timing vs. an average hour). Tomorrow is 56 rentals lower than typical: Weather forecast (14 deg C, cloudy / misty, 91% humidity, 4 km/h wind) (-32); Weekday commuter schedule (-19)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~623 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~533 rentals/hr). Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-18",
+    "weather_brief": "18 deg C, 71% humidity, Clear",
+    "predicted_total": 5921,
+    "typical_total": 5315,
+    "delta_vs_typical": 606,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 9.094947017729282e-13,
+    "day_summary": "For Tuesday, Dec 18, 2012, the model forecasts **5,921 total rentals**, which is **606 more** than a typical recent Tuesday (5,315 rentals across Dec 04, Dec 11, Nov 20, Nov 27).",
+    "driver_bullets": [
+      "Warmer weather forecast (18 deg C vs. 14 deg C typical): +839 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: -157 rentals",
+      "Weekday commuter schedule: -94 rentals",
+      "Multi-month ridership growth trend: +18 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": 839.3673831511057,
+      "Schedule & Calendar": -93.82589966300839,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -157.2816810281297,
+      "Overall Ridership Level": 17.73096400674781
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Light rain or snow is expected during 1 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 1
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 655,
+        "typical_rentals": 595,
+        "delta_vs_typical": 60,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Tuesday at 5:00 PM to about 595 rentals (+361 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 60 rentals higher than typical: Weather forecast (19 deg C, clear, 53% humidity, 26 km/h wind) (+59); Weekday commuter schedule (+17).",
+        "full_text": "Weekday evening commute rush pushes a typical Tuesday at 5:00 PM to about 595 rentals (+361 from schedule timing vs. an average hour). Tomorrow is 60 rentals higher than typical: Weather forecast (19 deg C, clear, 53% humidity, 26 km/h wind) (+59); Weekday commuter schedule (+17)."
+      },
+      {
+        "rank": 2,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 619,
+        "typical_rentals": 555,
+        "delta_vs_typical": 64,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Tuesday at 6:00 PM to about 555 rentals (+332 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 64 rentals higher than typical: Weather forecast (17 deg C, cloudy / misty, 59% humidity, 12 km/h wind) (+47); Weekday commuter schedule (+24).",
+        "full_text": "Weekday evening commute rush pushes a typical Tuesday at 6:00 PM to about 555 rentals (+332 from schedule timing vs. an average hour). Tomorrow is 64 rentals higher than typical: Weather forecast (17 deg C, cloudy / misty, 59% humidity, 12 km/h wind) (+47); Weekday commuter schedule (+24)."
+      },
+      {
+        "rank": 3,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 606,
+        "typical_rentals": 618,
+        "delta_vs_typical": -12,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Tuesday at 8:00 AM to about 618 rentals (+365 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 12 rentals lower than typical: Weather forecast (16 deg C, cloudy / misty, 100% humidity, 0 km/h wind) (+15); Late-year seasonal trend adjustment (-11).",
+        "full_text": "Weekday morning commute rush pushes a typical Tuesday at 8:00 AM to about 618 rentals (+365 from schedule timing vs. an average hour). Tomorrow is 12 rentals lower than typical: Weather forecast (16 deg C, cloudy / misty, 100% humidity, 0 km/h wind) (+15); Late-year seasonal trend adjustment (-11)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~606 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~655 rentals/hr). Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-19",
+    "weather_brief": "13 deg C, 70% humidity, Clear",
+    "predicted_total": 4981,
+    "typical_total": 5556,
+    "delta_vs_typical": -575,
+    "clipping_floor_adj_delta": 1.61,
+    "max_additivity_error": 7.958078640513122e-13,
+    "day_summary": "For Wednesday, Dec 19, 2012, the model forecasts **4,981 total rentals**, which is **575 fewer** than a typical recent Wednesday (5,556 rentals across Dec 05, Dec 12, Nov 14, Nov 28).",
+    "driver_bullets": [
+      "Late-year seasonal trend adjustment: -277 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: -247 rentals",
+      "Forecasted weather conditions (13 deg C, 70% humidity, Clear): -120 rentals",
+      "Weekday commuter schedule: +67 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -120.27097902680637,
+      "Schedule & Calendar": 67.00899240523492,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -246.98851474820555,
+      "Overall Ridership Level": -276.5262471289846
+    },
+    "confidence": {
+      "level": "High",
+      "reasons": [
+        "Normal calendar day with typical seasonal weather and steady recent ridership patterns."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 0
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 575,
+        "typical_rentals": 664,
+        "delta_vs_typical": -89,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Wednesday at 8:00 AM to about 664 rentals (+376 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 89 rentals lower than typical: Weather forecast (9 deg C, clear, 94% humidity, 13 km/h wind) (-38); Weekday commuter schedule (-19).",
+        "full_text": "Weekday morning commute rush pushes a typical Wednesday at 8:00 AM to about 664 rentals (+376 from schedule timing vs. an average hour). Tomorrow is 89 rentals lower than typical: Weather forecast (9 deg C, clear, 94% humidity, 13 km/h wind) (-38); Weekday commuter schedule (-19)."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 542,
+        "typical_rentals": 617,
+        "delta_vs_typical": -75,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Wednesday at 5:00 PM to about 617 rentals (+368 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 75 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-21); Late-year seasonal trend adjustment (-21).",
+        "full_text": "Weekday evening commute rush pushes a typical Wednesday at 5:00 PM to about 617 rentals (+368 from schedule timing vs. an average hour). Tomorrow is 75 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-21); Late-year seasonal trend adjustment (-21)."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 515,
+        "typical_rentals": 571,
+        "delta_vs_typical": -56,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Wednesday at 6:00 PM to about 571 rentals (+339 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 56 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-17); Late-year seasonal trend adjustment (-15).",
+        "full_text": "Weekday evening commute rush pushes a typical Wednesday at 6:00 PM to about 571 rentals (+339 from schedule timing vs. an average hour). Tomorrow is 56 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-17); Late-year seasonal trend adjustment (-15)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~575 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~542 rentals/hr)."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-20",
+    "weather_brief": "12 deg C, 59% humidity, Cloudy / Misty (6h wet weather)",
+    "predicted_total": 4443,
+    "typical_total": 5381,
+    "delta_vs_typical": -938,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 6.821210263296962e-13,
+    "day_summary": "For Thursday, Dec 20, 2012, the model forecasts **4,443 total rentals**, which is **938 fewer** than a typical recent Thursday (5,381 rentals across Dec 06, Dec 13, Nov 15, Nov 29).",
+    "driver_bullets": [
+      "Wet weather forecast (12 deg C with 6h of rain or snow): -572 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: -179 rentals",
+      "Late-year seasonal trend adjustment: -158 rentals",
+      "Weekday commuter schedule: -29 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -571.7723265732886,
+      "Schedule & Calendar": -29.30663818378072,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -178.63707299463638,
+      "Overall Ridership Level": -158.0743457256981
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (6 hours of rain or snow), which causes sharp, hard-to-time ridership drops."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 6
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 560,
+        "typical_rentals": 638,
+        "delta_vs_typical": -78,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Thursday at 8:00 AM to about 638 rentals (+365 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 78 rentals lower than typical: Weather forecast (11 deg C, cloudy / misty, 71% humidity, 8 km/h wind) (-34); Weekday commuter schedule (-20).",
+        "full_text": "Weekday morning commute rush pushes a typical Thursday at 8:00 AM to about 638 rentals (+365 from schedule timing vs. an average hour). Tomorrow is 78 rentals lower than typical: Weather forecast (11 deg C, cloudy / misty, 71% humidity, 8 km/h wind) (-34); Weekday commuter schedule (-20)."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 481,
+        "typical_rentals": 585,
+        "delta_vs_typical": -104,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Thursday at 5:00 PM to about 585 rentals (+360 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 104 rentals lower than typical: Weather forecast (13 deg C, cloudy / misty, 57% humidity, 5 km/h wind) (-43); Weekday commuter schedule (-40).",
+        "full_text": "Weekday evening commute rush pushes a typical Thursday at 5:00 PM to about 585 rentals (+360 from schedule timing vs. an average hour). Tomorrow is 104 rentals lower than typical: Weather forecast (13 deg C, cloudy / misty, 57% humidity, 5 km/h wind) (-43); Weekday commuter schedule (-40)."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 461,
+        "typical_rentals": 555,
+        "delta_vs_typical": -94,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Thursday at 6:00 PM to about 555 rentals (+335 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 94 rentals lower than typical: Weekday commuter schedule (-39); Weather forecast (13 deg C, cloudy / misty, 61% humidity, 9 km/h wind) (-34).",
+        "full_text": "Weekday evening commute rush pushes a typical Thursday at 6:00 PM to about 555 rentals (+335 from schedule timing vs. an average hour). Tomorrow is 94 rentals lower than typical: Weekday commuter schedule (-39); Weather forecast (13 deg C, cloudy / misty, 61% humidity, 9 km/h wind) (-34)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~560 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~481 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-21",
+    "weather_brief": "13 deg C, 49% humidity, Cloudy / Misty (5h wet weather)",
+    "predicted_total": 4513,
+    "typical_total": 5230,
+    "delta_vs_typical": -717,
+    "clipping_floor_adj_delta": 32.36,
+    "max_additivity_error": 1.0231815394945443e-12,
+    "day_summary": "For Friday, Dec 21, 2012, the model forecasts **4,513 total rentals**, which is **717 fewer** than a typical recent Friday (5,230 rentals across Dec 07, Dec 14, Nov 23, Nov 30).",
+    "driver_bullets": [
+      "Wet weather forecast (13 deg C with 5h of rain or snow): -519 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: -231 rentals",
+      "Overnight non-negative demand floor adjustment: +32 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -518.9064813390946,
+      "Schedule & Calendar": 3.3256336294869584,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -231.3319856858999,
+      "Overall Ridership Level": -2.189598899465068
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (5 hours of rain or snow), which causes sharp, hard-to-time ridership drops.",
+        "Tomorrow's weather combination sits outside 95% of historical days."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 5
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 566,
+        "typical_rentals": 564,
+        "delta_vs_typical": 2,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Friday at 8:00 AM to about 564 rentals (+341 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow's 8:00 AM closely matches that typical level.",
+        "full_text": "Weekday morning commute rush pushes a typical Friday at 8:00 AM to about 564 rentals (+341 from schedule timing vs. an average hour). Tomorrow's 8:00 AM closely matches that typical level."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 482,
+        "typical_rentals": 530,
+        "delta_vs_typical": -48,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Friday at 5:00 PM to about 530 rentals (+316 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 48 rentals lower than typical: Weather forecast (12 deg C, cloudy / misty, 44% humidity, 28 km/h wind) (-32); Late-autumn / winter daylight and seasonal calendar effects (-15).",
+        "full_text": "Weekday evening commute rush pushes a typical Friday at 5:00 PM to about 530 rentals (+316 from schedule timing vs. an average hour). Tomorrow is 48 rentals lower than typical: Weather forecast (12 deg C, cloudy / misty, 44% humidity, 28 km/h wind) (-32); Late-autumn / winter daylight and seasonal calendar effects (-15)."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 432,
+        "typical_rentals": 473,
+        "delta_vs_typical": -41,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Friday at 6:00 PM to about 473 rentals (+266 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 41 rentals lower than typical: Weather forecast (10 deg C, cloudy / misty, 46% humidity, 15 km/h wind) (-26); Late-autumn / winter daylight and seasonal calendar effects (-11).",
+        "full_text": "Weekday evening commute rush pushes a typical Friday at 6:00 PM to about 473 rentals (+266 from schedule timing vs. an average hour). Tomorrow is 41 rentals lower than typical: Weather forecast (10 deg C, cloudy / misty, 46% humidity, 15 km/h wind) (-26); Late-autumn / winter daylight and seasonal calendar effects (-11)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~566 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~482 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-22",
+    "weather_brief": "12 deg C, 51% humidity, Clear",
+    "predicted_total": 3421,
+    "typical_total": 4415,
+    "delta_vs_typical": -994,
+    "clipping_floor_adj_delta": 36.78,
+    "max_additivity_error": 4.831690603168681e-13,
+    "day_summary": "For Saturday, Dec 22, 2012, the model forecasts **3,421 total rentals**, which is **994 fewer** than a typical recent Saturday (4,415 rentals across Dec 01, Dec 08, Dec 15, Nov 24).",
+    "driver_bullets": [
+      "Late-autumn / winter daylight and seasonal calendar effects: -633 rentals",
+      "Forecasted weather conditions (12 deg C, 51% humidity, Clear): -265 rentals",
+      "Late-year seasonal trend adjustment: -69 rentals",
+      "Weekend leisure schedule: -63 rentals",
+      "Overnight non-negative demand floor adjustment: +37 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -265.3977160277225,
+      "Schedule & Calendar": -63.452843008676204,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -632.68011203641,
+      "Overall Ridership Level": -69.45148078470845
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Unusually strong wind gusts are in the forecast.",
+        "Tomorrow's weather combination sits outside 95% of historical days."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 0
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 368,
+        "typical_rentals": 426,
+        "delta_vs_typical": -58,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Saturday at 1:00 PM to about 426 rentals (+208 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 58 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-26); Weather forecast (13 deg C, clear, 42% humidity, 26 km/h wind) (-26).",
+        "full_text": "Weekend midday leisure riding pushes a typical Saturday at 1:00 PM to about 426 rentals (+208 from schedule timing vs. an average hour). Tomorrow is 58 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-26); Weather forecast (13 deg C, clear, 42% humidity, 26 km/h wind) (-26)."
+      },
+      {
+        "rank": 2,
+        "hour": 15,
+        "hour_label": "3:00 PM",
+        "expected_rentals": 366,
+        "typical_rentals": 425,
+        "delta_vs_typical": -58,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Saturday at 3:00 PM to about 425 rentals (+201 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 58 rentals lower than typical: Weather forecast (15 deg C, clear, 34% humidity, 41 km/h wind) (-31); Late-autumn / winter daylight and seasonal calendar effects (-21).",
+        "full_text": "Weekend midday leisure riding pushes a typical Saturday at 3:00 PM to about 425 rentals (+201 from schedule timing vs. an average hour). Tomorrow is 58 rentals lower than typical: Weather forecast (15 deg C, clear, 34% humidity, 41 km/h wind) (-31); Late-autumn / winter daylight and seasonal calendar effects (-21)."
+      },
+      {
+        "rank": 3,
+        "hour": 14,
+        "hour_label": "2:00 PM",
+        "expected_rentals": 365,
+        "typical_rentals": 382,
+        "delta_vs_typical": -16,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Saturday at 2:00 PM to about 382 rentals (+190 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 16 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-26); Weekend leisure schedule (+6).",
+        "full_text": "Weekend midday leisure riding pushes a typical Saturday at 2:00 PM to about 382 rentals (+190 from schedule timing vs. an average hour). Tomorrow is 16 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-26); Weekend leisure schedule (+6)."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 1:00 PM (~368 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 12:00 PM. Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-23",
+    "weather_brief": "8 deg C, 60% humidity, Clear",
+    "predicted_total": 1754,
+    "typical_total": 3549,
+    "delta_vs_typical": -1794,
+    "clipping_floor_adj_delta": 153.35,
+    "max_additivity_error": 7.958078640513122e-13,
+    "day_summary": "For Sunday, Dec 23, 2012, the model forecasts **1,754 total rentals**, which is **1,794 fewer** than a typical recent Sunday (3,549 rentals across Dec 02, Dec 09, Dec 16, Nov 25).",
+    "driver_bullets": [
+      "Late-autumn / winter daylight and seasonal calendar effects: -1,130 rentals",
+      "Late-year seasonal trend adjustment: -471 rentals",
+      "Colder weather forecast (8 deg C vs. 13 deg C typical): -220 rentals",
+      "Weekend leisure schedule: -126 rentals",
+      "Overnight non-negative demand floor adjustment: +153 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -220.27274656917976,
+      "Schedule & Calendar": -126.02916680881901,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -1129.9805566370212,
+      "Overall Ridership Level": -471.456894354586
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Unusually cold forecast (8 deg C, among the coldest 5% of days)."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 0
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 15,
+        "hour_label": "3:00 PM",
+        "expected_rentals": 216,
+        "typical_rentals": 318,
+        "delta_vs_typical": -102,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Sunday at 3:00 PM to about 318 rentals (+147 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 102 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-58); Late-year seasonal trend adjustment (-30).",
+        "full_text": "Weekend midday leisure riding pushes a typical Sunday at 3:00 PM to about 318 rentals (+147 from schedule timing vs. an average hour). Tomorrow is 102 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-58); Late-year seasonal trend adjustment (-30)."
+      },
+      {
+        "rank": 2,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 215,
+        "typical_rentals": 332,
+        "delta_vs_typical": -117,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Sunday at 1:00 PM to about 332 rentals (+161 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 117 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-58); Late-year seasonal trend adjustment (-23).",
+        "full_text": "Weekend midday leisure riding pushes a typical Sunday at 1:00 PM to about 332 rentals (+161 from schedule timing vs. an average hour). Tomorrow is 117 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-58); Late-year seasonal trend adjustment (-23)."
+      },
+      {
+        "rank": 3,
+        "hour": 12,
+        "hour_label": "12:00 PM",
+        "expected_rentals": 207,
+        "typical_rentals": 338,
+        "delta_vs_typical": -131,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Sunday at 12:00 PM to about 338 rentals (+168 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 131 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-57); Late-year seasonal trend adjustment (-28).",
+        "full_text": "Weekend midday leisure riding pushes a typical Sunday at 12:00 PM to about 338 rentals (+168 from schedule timing vs. an average hour). Tomorrow is 131 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-57); Late-year seasonal trend adjustment (-28)."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 3:00 PM (~216 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 11:00 AM. Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-24",
+    "weather_brief": "8 deg C, 67% humidity, Light Rain / Snow (8h wet weather)",
+    "predicted_total": 2781,
+    "typical_total": 5321,
+    "delta_vs_typical": -2540,
+    "clipping_floor_adj_delta": 69.67,
+    "max_additivity_error": 6.821210263296962e-13,
+    "day_summary": "For Monday, Dec 24, 2012, the model forecasts **2,781 total rentals**, which is **2,540 fewer** than a typical recent Monday (5,321 rentals across Dec 03, Dec 10, Dec 17, Nov 26).",
+    "driver_bullets": [
+      "Wet weather forecast (8 deg C with 8h of rain or snow): -1,474 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: -813 rentals",
+      "Late-year seasonal trend adjustment: -410 rentals",
+      "Holiday-eve schedule reducing normal office commuting: +87 rentals",
+      "Overnight non-negative demand floor adjustment: +70 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -1473.805311893372,
+      "Schedule & Calendar": 86.59367226075899,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -812.5754973714647,
+      "Overall Ridership Level": -409.52487321292733
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Today is the eve of a major holiday, when many offices close early even though standard calendars list it as a workday.",
+        "Severe weather forecast (8 hours of rain or snow), which causes sharp, hard-to-time ridership drops.",
+        "Unusually cold forecast (8 deg C, among the coldest 5% of days)."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": true,
+      "was_yesterday_holiday": false,
+      "rain_hours": 8
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 488,
+        "typical_rentals": 624,
+        "delta_vs_typical": -137,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Monday at 8:00 AM to about 624 rentals (+351 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 137 rentals lower than typical: Weather forecast (7 deg C, clear, 65% humidity, 0 km/h wind) (-53); Late-autumn / winter daylight and seasonal calendar effects (-43).",
+        "full_text": "Weekday morning commute rush pushes a typical Monday at 8:00 AM to about 624 rentals (+351 from schedule timing vs. an average hour). Tomorrow is 137 rentals lower than typical: Weather forecast (7 deg C, clear, 65% humidity, 0 km/h wind) (-53); Late-autumn / winter daylight and seasonal calendar effects (-43)."
+      },
+      {
+        "rank": 2,
+        "hour": 7,
+        "hour_label": "7:00 AM",
+        "expected_rentals": 300,
+        "typical_rentals": 369,
+        "delta_vs_typical": -69,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Monday at 7:00 AM to about 369 rentals (+142 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 69 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-37); Weather forecast (6 deg C, clear, 60% humidity, 0 km/h wind) (-24).",
+        "full_text": "Weekday morning commute rush pushes a typical Monday at 7:00 AM to about 369 rentals (+142 from schedule timing vs. an average hour). Tomorrow is 69 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-37); Weather forecast (6 deg C, clear, 60% humidity, 0 km/h wind) (-24)."
+      },
+      {
+        "rank": 3,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 281,
+        "typical_rentals": 585,
+        "delta_vs_typical": -304,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Monday at 5:00 PM to about 585 rentals (+349 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 304 rentals lower than typical: Weather forecast (10 deg C, light rain / snow, 82% humidity, 11 km/h wind) (-158); Holiday-eve schedule reducing normal office commuting (-87).",
+        "full_text": "Weekday evening commute rush pushes a typical Monday at 5:00 PM to about 585 rentals (+349 from schedule timing vs. an average hour). Tomorrow is 304 rentals lower than typical: Weather forecast (10 deg C, light rain / snow, 82% humidity, 11 km/h wind) (-158); Holiday-eve schedule reducing normal office commuting (-87)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~488 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~281 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-25",
+    "weather_brief": "11 deg C, 79% humidity, Cloudy / Misty",
+    "predicted_total": 2213,
+    "typical_total": 5327,
+    "delta_vs_typical": -3115,
+    "clipping_floor_adj_delta": 28.41,
+    "max_additivity_error": 4.920508445138694e-13,
+    "day_summary": "For Tuesday, Dec 25, 2012, the model forecasts **2,213 total rentals**, which is **3,115 fewer** than a typical recent Tuesday (5,327 rentals across Dec 04, Dec 11, Dec 18, Nov 27).",
+    "driver_bullets": [
+      "Late-autumn / winter daylight and seasonal calendar effects: -1,246 rentals",
+      "Colder weather forecast (11 deg C vs. 15 deg C typical): -645 rentals",
+      "Late-year seasonal trend adjustment: -631 rentals",
+      "Public holiday schedule replacing normal weekday commuting: -621 rentals",
+      "Overnight non-negative demand floor adjustment: +28 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -644.8404648506189,
+      "Schedule & Calendar": -620.9173396752376,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -1246.4002865984626,
+      "Overall Ridership Level": -630.9725941241645
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Today is a major public holiday, a rare calendar regime seen only once per year in training history.",
+        "Light rain or snow is expected during 2 hour(s) of the day."
+      ],
+      "is_holiday": true,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 12,
+        "hour_label": "12:00 PM",
+        "expected_rentals": 257,
+        "typical_rentals": 221,
+        "delta_vs_typical": 35,
+        "peak_driver_text": "Holiday midday leisure travel pushes a typical Tuesday at 12:00 PM to about 221 rentals (+2 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 35 rentals higher than typical: Public holiday schedule replacing normal weekday commuting (+115); Late-autumn / winter daylight and seasonal calendar effects (-55).",
+        "full_text": "Holiday midday leisure travel pushes a typical Tuesday at 12:00 PM to about 221 rentals (+2 from schedule timing vs. an average hour). Tomorrow is 35 rentals higher than typical: Public holiday schedule replacing normal weekday commuting (+115); Late-autumn / winter daylight and seasonal calendar effects (-55)."
+      },
+      {
+        "rank": 2,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 236,
+        "typical_rentals": 228,
+        "delta_vs_typical": 8,
+        "peak_driver_text": "Holiday midday leisure travel pushes a typical Tuesday at 1:00 PM to about 228 rentals (-10 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 8 rentals higher than typical: Public holiday schedule replacing normal weekday commuting (+108); Late-autumn / winter daylight and seasonal calendar effects (-60).",
+        "full_text": "Holiday midday leisure travel pushes a typical Tuesday at 1:00 PM to about 228 rentals (-10 from schedule timing vs. an average hour). Tomorrow is 8 rentals higher than typical: Public holiday schedule replacing normal weekday commuting (+108); Late-autumn / winter daylight and seasonal calendar effects (-60)."
+      },
+      {
+        "rank": 3,
+        "hour": 14,
+        "hour_label": "2:00 PM",
+        "expected_rentals": 230,
+        "typical_rentals": 198,
+        "delta_vs_typical": 32,
+        "peak_driver_text": "Holiday midday leisure travel pushes a typical Tuesday at 2:00 PM to about 198 rentals (-25 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 32 rentals higher than typical: Public holiday schedule replacing normal weekday commuting (+118); Late-autumn / winter daylight and seasonal calendar effects (-60).",
+        "full_text": "Holiday midday leisure travel pushes a typical Tuesday at 2:00 PM to about 198 rentals (-25 from schedule timing vs. an average hour). Tomorrow is 32 rentals higher than typical: Public holiday schedule replacing normal weekday commuting (+118); Late-autumn / winter daylight and seasonal calendar effects (-60)."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 12:00 PM (~257 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 11:00 AM. Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-26",
+    "weather_brief": "12 deg C, 90% humidity, Light Rain / Snow (11h wet weather)",
+    "predicted_total": 1621,
+    "typical_total": 5489,
+    "delta_vs_typical": -3868,
+    "clipping_floor_adj_delta": 23.21,
+    "max_additivity_error": 7.673861546209082e-13,
+    "day_summary": "For Wednesday, Dec 26, 2012, the model forecasts **1,621 total rentals**, which is **3,868 fewer** than a typical recent Wednesday (5,489 rentals across Dec 05, Dec 12, Dec 19, Nov 28).",
+    "driver_bullets": [
+      "Wet weather forecast (12 deg C with 11h of rain or snow): -2,281 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: -904 rentals",
+      "Late-year seasonal trend adjustment: -596 rentals",
+      "Weekday commuter schedule: -110 rentals",
+      "Overnight non-negative demand floor adjustment: +23 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -2281.41870756149,
+      "Schedule & Calendar": -110.2266643847548,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -904.1039670898192,
+      "Overall Ridership Level": -595.5167760567235
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Yesterday was a public holiday, so recent-day ridership signals reflect holiday travel rather than a typical workday.",
+        "Severe weather forecast (11 hours of rain or snow), which causes sharp, hard-to-time ridership drops."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": true,
+      "rain_hours": 11
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 259,
+        "typical_rentals": 640,
+        "delta_vs_typical": -381,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Wednesday at 8:00 AM to about 640 rentals (+368 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 381 rentals lower than typical: Weather forecast (9 deg C, light rain / snow, 95% humidity, 21 km/h wind) (-166); Weekday commuter schedule (-110).",
+        "full_text": "Weekday morning commute rush pushes a typical Wednesday at 8:00 AM to about 640 rentals (+368 from schedule timing vs. an average hour). Tomorrow is 381 rentals lower than typical: Weather forecast (9 deg C, light rain / snow, 95% humidity, 21 km/h wind) (-166); Weekday commuter schedule (-110)."
+      },
+      {
+        "rank": 2,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 199,
+        "typical_rentals": 557,
+        "delta_vs_typical": -359,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Wednesday at 6:00 PM to about 557 rentals (+335 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 359 rentals lower than typical: Weather forecast (15 deg C, light rain / snow, 91% humidity, 23 km/h wind) (-159); Weekday commuter schedule (-115).",
+        "full_text": "Weekday evening commute rush pushes a typical Wednesday at 6:00 PM to about 557 rentals (+335 from schedule timing vs. an average hour). Tomorrow is 359 rentals lower than typical: Weather forecast (15 deg C, light rain / snow, 91% humidity, 23 km/h wind) (-159); Weekday commuter schedule (-115)."
+      },
+      {
+        "rank": 3,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 144,
+        "typical_rentals": 592,
+        "delta_vs_typical": -447,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Wednesday at 5:00 PM to about 592 rentals (+357 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 447 rentals lower than typical: Weather forecast (12 deg C, light rain / snow, 100% humidity, 27 km/h wind) (-206); Weekday commuter schedule (-147).",
+        "full_text": "Weekday evening commute rush pushes a typical Wednesday at 5:00 PM to about 592 rentals (+357 from schedule timing vs. an average hour). Tomorrow is 447 rentals lower than typical: Weather forecast (12 deg C, light rain / snow, 100% humidity, 27 km/h wind) (-206); Weekday commuter schedule (-147)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~259 rentals/hr). Begin shifting bikes out of downtown docks by 4:00 PM before the 6:00 PM return peak (~199 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-27",
+    "weather_brief": "11 deg C, 60% humidity, Cloudy / Misty (4h wet weather)",
+    "predicted_total": 2753,
+    "typical_total": 5093,
+    "delta_vs_typical": -2340,
+    "clipping_floor_adj_delta": 31.3,
+    "max_additivity_error": 4.831690603168681e-13,
+    "day_summary": "For Thursday, Dec 27, 2012, the model forecasts **2,753 total rentals**, which is **2,340 fewer** than a typical recent Thursday (5,093 rentals across Dec 06, Dec 13, Dec 20, Nov 29).",
+    "driver_bullets": [
+      "Late-autumn / winter daylight and seasonal calendar effects: -1,181 rentals",
+      "Late-year seasonal trend adjustment: -748 rentals",
+      "Wet weather forecast (11 deg C with 4h of rain or snow): -520 rentals",
+      "Weekday commuter schedule: +77 rentals",
+      "Overnight non-negative demand floor adjustment: +31 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -519.6660187721357,
+      "Schedule & Calendar": 76.8478966881359,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -1180.875629446935,
+      "Overall Ridership Level": -747.6566787706511
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (4 hours of rain or snow), which causes sharp, hard-to-time ridership drops.",
+        "Unusually strong wind gusts are in the forecast.",
+        "Model forecast errors over the past 7 days have been higher than usual."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 4
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 447,
+        "typical_rentals": 629,
+        "delta_vs_typical": -182,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Thursday at 8:00 AM to about 629 rentals (+370 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 182 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-84); Late-year seasonal trend adjustment (-46).",
+        "full_text": "Weekday morning commute rush pushes a typical Thursday at 8:00 AM to about 629 rentals (+370 from schedule timing vs. an average hour). Tomorrow is 182 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-84); Late-year seasonal trend adjustment (-46)."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 385,
+        "typical_rentals": 557,
+        "delta_vs_typical": -172,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Thursday at 5:00 PM to about 557 rentals (+347 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 172 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-74); Late-year seasonal trend adjustment (-44).",
+        "full_text": "Weekday evening commute rush pushes a typical Thursday at 5:00 PM to about 557 rentals (+347 from schedule timing vs. an average hour). Tomorrow is 172 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-74); Late-year seasonal trend adjustment (-44)."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 359,
+        "typical_rentals": 515,
+        "delta_vs_typical": -156,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Thursday at 6:00 PM to about 515 rentals (+316 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 156 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-72); Late-year seasonal trend adjustment (-42).",
+        "full_text": "Weekday evening commute rush pushes a typical Thursday at 6:00 PM to about 515 rentals (+316 from schedule timing vs. an average hour). Tomorrow is 156 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-72); Late-year seasonal trend adjustment (-42)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~447 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~385 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-28",
+    "weather_brief": "11 deg C, 67% humidity, Cloudy / Misty",
+    "predicted_total": 2908,
+    "typical_total": 5056,
+    "delta_vs_typical": -2147,
+    "clipping_floor_adj_delta": 0.6,
+    "max_additivity_error": 8.526512829121202e-13,
+    "day_summary": "For Friday, Dec 28, 2012, the model forecasts **2,908 total rentals**, which is **2,147 fewer** than a typical recent Friday (5,056 rentals across Dec 07, Dec 14, Dec 21, Nov 30).",
+    "driver_bullets": [
+      "Late-autumn / winter daylight and seasonal calendar effects: -1,045 rentals",
+      "Late-year seasonal trend adjustment: -704 rentals",
+      "Forecasted weather conditions (11 deg C, 67% humidity, Cloudy / Misty): -401 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -401.45785147732033,
+      "Schedule & Calendar": 2.9520556218070055,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -1045.2420127055348,
+      "Overall Ridership Level": -704.0720434062754
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Light rain or snow is expected during 1 hour(s) of the day.",
+        "Model forecast errors over the past 7 days have been higher than usual."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 1
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 411,
+        "typical_rentals": 574,
+        "delta_vs_typical": -163,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Friday at 8:00 AM to about 574 rentals (+332 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 163 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-76); Late-year seasonal trend adjustment (-44).",
+        "full_text": "Weekday morning commute rush pushes a typical Friday at 8:00 AM to about 574 rentals (+332 from schedule timing vs. an average hour). Tomorrow is 163 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-76); Late-year seasonal trend adjustment (-44)."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 306,
+        "typical_rentals": 515,
+        "delta_vs_typical": -209,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Friday at 5:00 PM to about 515 rentals (+312 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 209 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-74); Late-year seasonal trend adjustment (-47).",
+        "full_text": "Weekday evening commute rush pushes a typical Friday at 5:00 PM to about 515 rentals (+312 from schedule timing vs. an average hour). Tomorrow is 209 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-74); Late-year seasonal trend adjustment (-47)."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 270,
+        "typical_rentals": 458,
+        "delta_vs_typical": -189,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Friday at 6:00 PM to about 458 rentals (+260 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 189 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-68); Late-year seasonal trend adjustment (-45).",
+        "full_text": "Weekday evening commute rush pushes a typical Friday at 6:00 PM to about 458 rentals (+260 from schedule timing vs. an average hour). Tomorrow is 189 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-68); Late-year seasonal trend adjustment (-45)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~411 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~306 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-29",
+    "weather_brief": "9 deg C, 75% humidity, Cloudy / Misty (5h wet weather)",
+    "predicted_total": 1461,
+    "typical_total": 4363,
+    "delta_vs_typical": -2902,
+    "clipping_floor_adj_delta": 193.25,
+    "max_additivity_error": 5.115907697472721e-13,
+    "day_summary": "For Saturday, Dec 29, 2012, the model forecasts **1,461 total rentals**, which is **2,902 fewer** than a typical recent Saturday (4,363 rentals across Dec 01, Dec 08, Dec 15, Dec 22).",
+    "driver_bullets": [
+      "Wet weather forecast (9 deg C with 5h of rain or snow): -1,380 rentals",
+      "Late-year seasonal trend adjustment: -809 rentals",
+      "Late-autumn / winter daylight and seasonal calendar effects: -684 rentals",
+      "Weekend leisure schedule: -222 rentals",
+      "Overnight non-negative demand floor adjustment: +193 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -1380.411658611024,
+      "Schedule & Calendar": -222.4507534699984,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -683.901052291501,
+      "Overall Ridership Level": -808.825145852908
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (5 hours of rain or snow), which causes sharp, hard-to-time ridership drops.",
+        "Model forecast errors over the past 7 days have been higher than usual."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 5
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 14,
+        "hour_label": "2:00 PM",
+        "expected_rentals": 202,
+        "typical_rentals": 368,
+        "delta_vs_typical": -166,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Saturday at 2:00 PM to about 368 rentals (+178 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 166 rentals lower than typical: Weather forecast (9 deg C, cloudy / misty, 82% humidity, 8 km/h wind) (-81); Weekend leisure schedule (-34).",
+        "full_text": "Weekend midday leisure riding pushes a typical Saturday at 2:00 PM to about 368 rentals (+178 from schedule timing vs. an average hour). Tomorrow is 166 rentals lower than typical: Weather forecast (9 deg C, cloudy / misty, 82% humidity, 8 km/h wind) (-81); Weekend leisure schedule (-34)."
+      },
+      {
+        "rank": 2,
+        "hour": 15,
+        "hour_label": "3:00 PM",
+        "expected_rentals": 196,
+        "typical_rentals": 408,
+        "delta_vs_typical": -212,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Saturday at 3:00 PM to about 408 rentals (+195 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 212 rentals lower than typical: Weather forecast (8 deg C, cloudy / misty, 81% humidity, 9 km/h wind) (-102); Weekend leisure schedule (-53).",
+        "full_text": "Weekend midday leisure riding pushes a typical Saturday at 3:00 PM to about 408 rentals (+195 from schedule timing vs. an average hour). Tomorrow is 212 rentals lower than typical: Weather forecast (8 deg C, cloudy / misty, 81% humidity, 9 km/h wind) (-102); Weekend leisure schedule (-53)."
+      },
+      {
+        "rank": 3,
+        "hour": 12,
+        "hour_label": "12:00 PM",
+        "expected_rentals": 167,
+        "typical_rentals": 385,
+        "delta_vs_typical": -217,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Saturday at 12:00 PM to about 385 rentals (+197 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 217 rentals lower than typical: Weather forecast (8 deg C, light rain / snow, 99% humidity, 2 km/h wind) (-108); Weekend leisure schedule (-55).",
+        "full_text": "Weekend midday leisure riding pushes a typical Saturday at 12:00 PM to about 385 rentals (+197 from schedule timing vs. an average hour). Tomorrow is 217 rentals lower than typical: Weather forecast (8 deg C, light rain / snow, 99% humidity, 2 km/h wind) (-108); Weekend leisure schedule (-55)."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 2:00 PM (~202 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 11:00 AM. Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-30",
+    "weather_brief": "9 deg C, 50% humidity, Cloudy / Misty",
+    "predicted_total": 1802,
+    "typical_total": 3332,
+    "delta_vs_typical": -1530,
+    "clipping_floor_adj_delta": 157.28,
+    "max_additivity_error": 9.521272659185342e-13,
+    "day_summary": "For Sunday, Dec 30, 2012, the model forecasts **1,802 total rentals**, which is **1,530 fewer** than a typical recent Sunday (3,332 rentals across Dec 02, Dec 09, Dec 16, Dec 23).",
+    "driver_bullets": [
+      "Late-autumn / winter daylight and seasonal calendar effects: -876 rentals",
+      "Late-year seasonal trend adjustment: -594 rentals",
+      "Colder weather forecast (9 deg C vs. 13 deg C typical): -221 rentals",
+      "Overnight non-negative demand floor adjustment: +157 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -221.37650904017647,
+      "Schedule & Calendar": 3.8445488729719166,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -875.5985138525311,
+      "Overall Ridership Level": -593.8003073812683
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Light rain or snow is expected during 1 hour(s) of the day.",
+        "Unusually strong wind gusts are in the forecast."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 1
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 213,
+        "typical_rentals": 320,
+        "delta_vs_typical": -107,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Sunday at 1:00 PM to about 320 rentals (+160 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 107 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-46); Late-year seasonal trend adjustment (-28).",
+        "full_text": "Weekend midday leisure riding pushes a typical Sunday at 1:00 PM to about 320 rentals (+160 from schedule timing vs. an average hour). Tomorrow is 107 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-46); Late-year seasonal trend adjustment (-28)."
+      },
+      {
+        "rank": 2,
+        "hour": 14,
+        "hour_label": "2:00 PM",
+        "expected_rentals": 211,
+        "typical_rentals": 324,
+        "delta_vs_typical": -113,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Sunday at 2:00 PM to about 324 rentals (+155 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 113 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-41); Late-year seasonal trend adjustment (-29).",
+        "full_text": "Weekend midday leisure riding pushes a typical Sunday at 2:00 PM to about 324 rentals (+155 from schedule timing vs. an average hour). Tomorrow is 113 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-41); Late-year seasonal trend adjustment (-29)."
+      },
+      {
+        "rank": 3,
+        "hour": 12,
+        "hour_label": "12:00 PM",
+        "expected_rentals": 210,
+        "typical_rentals": 325,
+        "delta_vs_typical": -115,
+        "peak_driver_text": "Weekend midday leisure riding pushes a typical Sunday at 12:00 PM to about 325 rentals (+168 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 115 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-47); Late-year seasonal trend adjustment (-29).",
+        "full_text": "Weekend midday leisure riding pushes a typical Sunday at 12:00 PM to about 325 rentals (+168 from schedule timing vs. an average hour). Tomorrow is 115 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-47); Late-year seasonal trend adjustment (-29)."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 1:00 PM (~213 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 11:00 AM. Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Tuned LightGBM",
+    "date": "2012-12-31",
+    "weather_brief": "10 deg C, 54% humidity, Cloudy / Misty",
+    "predicted_total": 2775,
+    "typical_total": 5277,
+    "delta_vs_typical": -2502,
+    "clipping_floor_adj_delta": 46.25,
+    "max_additivity_error": 6.252776074688882e-13,
+    "day_summary": "For Monday, Dec 31, 2012, the model forecasts **2,775 total rentals**, which is **2,502 fewer** than a typical recent Monday (5,277 rentals across Dec 03, Dec 10, Dec 17, Nov 26).",
+    "driver_bullets": [
+      "Late-autumn / winter daylight and seasonal calendar effects: -1,183 rentals",
+      "Colder weather forecast (10 deg C vs. 16 deg C typical): -828 rentals",
+      "Late-year seasonal trend adjustment: -564 rentals",
+      "Holiday-eve schedule reducing normal office commuting: +26 rentals",
+      "Overnight non-negative demand floor adjustment: +46 rentals"
+    ],
+    "concept_deltas": {
+      "Weather Forecast": -827.8363641714461,
+      "Schedule & Calendar": 25.79395095680283,
+      "Recent Ridership Trend": 0.0,
+      "Time of Year": -1182.9063522770605,
+      "Overall Ridership Level": -563.5258714050218
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Today is the eve of a major holiday, when many offices close early even though standard calendars list it as a workday.",
+        "Light rain or snow is expected during 2 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": true,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 374,
+        "typical_rentals": 605,
+        "delta_vs_typical": -231,
+        "peak_driver_text": "Weekday morning commute rush pushes a typical Monday at 8:00 AM to about 605 rentals (+340 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 231 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-85); Weather forecast (7 deg C, cloudy / misty, 76% humidity, 20 km/h wind) (-53).",
+        "full_text": "Weekday morning commute rush pushes a typical Monday at 8:00 AM to about 605 rentals (+340 from schedule timing vs. an average hour). Tomorrow is 231 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-85); Weather forecast (7 deg C, cloudy / misty, 76% humidity, 20 km/h wind) (-53)."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 309,
+        "typical_rentals": 581,
+        "delta_vs_typical": -272,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Monday at 5:00 PM to about 581 rentals (+344 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 272 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-88); Holiday-eve schedule reducing normal office commuting (-76).",
+        "full_text": "Weekday evening commute rush pushes a typical Monday at 5:00 PM to about 581 rentals (+344 from schedule timing vs. an average hour). Tomorrow is 272 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-88); Holiday-eve schedule reducing normal office commuting (-76)."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 302,
+        "typical_rentals": 562,
+        "delta_vs_typical": -261,
+        "peak_driver_text": "Weekday evening commute rush pushes a typical Monday at 6:00 PM to about 562 rentals (+329 from schedule timing vs. an average hour).",
+        "delta_driver_text": "Tomorrow is 261 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-90); Holiday-eve schedule reducing normal office commuting (-73).",
+        "full_text": "Weekday evening commute rush pushes a typical Monday at 6:00 PM to about 562 rentals (+329 from schedule timing vs. an average hour). Tomorrow is 261 rentals lower than typical: Late-autumn / winter daylight and seasonal calendar effects (-90); Holiday-eve schedule reducing normal office commuting (-73)."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~374 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~309 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  }
+]

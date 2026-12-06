@@ -1,0 +1,1863 @@
+[
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-04",
+    "weather_brief": "19 deg C, 72% humidity, Cloudy / Misty (3h wet weather)",
+    "predicted_total": 3959,
+    "typical_total": 4843,
+    "delta_vs_typical": -884,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **3,959 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Tuesday, Nov 27, 2012 (884 fewer than the 4-week Tuesday average of 4,843).",
+    "driver_bullets": [
+      "Direct 7-day copy from Tuesday, Nov 27, 2012 (when weather was 9 deg C, 86% humidity, Light Rain / Snow (7h wet weather))",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (19 deg C, 72% humidity, Cloudy / Misty (3h wet weather))",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": -884.25
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Light rain or snow is expected during 3 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 3
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 527,
+        "typical_rentals": 588,
+        "delta_vs_typical": -61,
+        "peak_driver_text": "Repeats the 527 rentals observed at 5:00 PM on Tuesday, Nov 27, 2012 (61 lower than the 4-week Tuesday average of 588). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 527 rentals observed at 5:00 PM on Tuesday, Nov 27, 2012 (61 lower than the 4-week Tuesday average of 588). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 500,
+        "typical_rentals": 491,
+        "delta_vs_typical": 9,
+        "peak_driver_text": "Repeats the 500 rentals observed at 8:00 AM on Tuesday, Nov 27, 2012 (9 higher than the 4-week Tuesday average of 491). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 500 rentals observed at 8:00 AM on Tuesday, Nov 27, 2012 (9 higher than the 4-week Tuesday average of 491). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 482,
+        "typical_rentals": 522,
+        "delta_vs_typical": -40,
+        "peak_driver_text": "Repeats the 482 rentals observed at 6:00 PM on Tuesday, Nov 27, 2012 (40 lower than the 4-week Tuesday average of 522). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 482 rentals observed at 6:00 PM on Tuesday, Nov 27, 2012 (40 lower than the 4-week Tuesday average of 522). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~500 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~527 rentals/hr). Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-05",
+    "weather_brief": "19 deg C, 48% humidity, Cloudy / Misty",
+    "predicted_total": 5260,
+    "typical_total": 5339,
+    "delta_vs_typical": -79,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,260 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Wednesday, Nov 28, 2012 (79 fewer than the 4-week Wednesday average of 5,339).",
+    "driver_bullets": [
+      "Direct 7-day copy from Wednesday, Nov 28, 2012 (when weather was 11 deg C, 48% humidity, Cloudy / Misty)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (19 deg C, 48% humidity, Cloudy / Misty)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": -79.0
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Light rain or snow is expected during 2 hour(s) of the day.",
+        "Unusually strong wind gusts are in the forecast."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 692,
+        "typical_rentals": 651,
+        "delta_vs_typical": 41,
+        "peak_driver_text": "Repeats the 692 rentals observed at 8:00 AM on Wednesday, Nov 28, 2012 (41 higher than the 4-week Wednesday average of 651). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 692 rentals observed at 8:00 AM on Wednesday, Nov 28, 2012 (41 higher than the 4-week Wednesday average of 651). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 563,
+        "typical_rentals": 596,
+        "delta_vs_typical": -34,
+        "peak_driver_text": "Repeats the 563 rentals observed at 5:00 PM on Wednesday, Nov 28, 2012 (34 lower than the 4-week Wednesday average of 596). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 563 rentals observed at 5:00 PM on Wednesday, Nov 28, 2012 (34 lower than the 4-week Wednesday average of 596). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 542,
+        "typical_rentals": 540,
+        "delta_vs_typical": 2,
+        "peak_driver_text": "Repeats the 542 rentals observed at 6:00 PM on Wednesday, Nov 28, 2012 (2 higher than the 4-week Wednesday average of 540). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 542 rentals observed at 6:00 PM on Wednesday, Nov 28, 2012 (2 higher than the 4-week Wednesday average of 540). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~692 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~563 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-06",
+    "weather_brief": "10 deg C, 49% humidity, Cloudy / Misty",
+    "predicted_total": 5329,
+    "typical_total": 5522,
+    "delta_vs_typical": -192,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,329 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Thursday, Nov 29, 2012 (192 fewer than the 4-week Thursday average of 5,522).",
+    "driver_bullets": [
+      "Direct 7-day copy from Thursday, Nov 29, 2012 (when weather was 10 deg C, 55% humidity, Clear)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (10 deg C, 49% humidity, Cloudy / Misty)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": -192.5
+    },
+    "confidence": {
+      "level": "High",
+      "reasons": [
+        "Normal calendar day with typical seasonal weather and steady recent ridership patterns."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 0
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 679,
+        "typical_rentals": 668,
+        "delta_vs_typical": 11,
+        "peak_driver_text": "Repeats the 679 rentals observed at 8:00 AM on Thursday, Nov 29, 2012 (11 higher than the 4-week Thursday average of 668). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 679 rentals observed at 8:00 AM on Thursday, Nov 29, 2012 (11 higher than the 4-week Thursday average of 668). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 561,
+        "typical_rentals": 601,
+        "delta_vs_typical": -40,
+        "peak_driver_text": "Repeats the 561 rentals observed at 5:00 PM on Thursday, Nov 29, 2012 (40 lower than the 4-week Thursday average of 601). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 561 rentals observed at 5:00 PM on Thursday, Nov 29, 2012 (40 lower than the 4-week Thursday average of 601). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 537,
+        "typical_rentals": 574,
+        "delta_vs_typical": -37,
+        "peak_driver_text": "Repeats the 537 rentals observed at 6:00 PM on Thursday, Nov 29, 2012 (37 lower than the 4-week Thursday average of 574). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 537 rentals observed at 6:00 PM on Thursday, Nov 29, 2012 (37 lower than the 4-week Thursday average of 574). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~679 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~561 rentals/hr)."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-07",
+    "weather_brief": "12 deg C, 81% humidity, Cloudy / Misty",
+    "predicted_total": 5668,
+    "typical_total": 5317,
+    "delta_vs_typical": 351,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,668 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Friday, Nov 30, 2012 (351 more than the 4-week Friday average of 5,317).",
+    "driver_bullets": [
+      "Direct 7-day copy from Friday, Nov 30, 2012 (when weather was 12 deg C, 65% humidity, Cloudy / Misty)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (12 deg C, 81% humidity, Cloudy / Misty)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": 351.0
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Light rain or snow is expected during 2 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 729,
+        "typical_rentals": 557,
+        "delta_vs_typical": 172,
+        "peak_driver_text": "Repeats the 729 rentals observed at 8:00 AM on Friday, Nov 30, 2012 (172 higher than the 4-week Friday average of 557). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 729 rentals observed at 8:00 AM on Friday, Nov 30, 2012 (172 higher than the 4-week Friday average of 557). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 582,
+        "typical_rentals": 529,
+        "delta_vs_typical": 53,
+        "peak_driver_text": "Repeats the 582 rentals observed at 5:00 PM on Friday, Nov 30, 2012 (53 higher than the 4-week Friday average of 529). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 582 rentals observed at 5:00 PM on Friday, Nov 30, 2012 (53 higher than the 4-week Friday average of 529). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 509,
+        "typical_rentals": 430,
+        "delta_vs_typical": 80,
+        "peak_driver_text": "Repeats the 509 rentals observed at 6:00 PM on Friday, Nov 30, 2012 (80 higher than the 4-week Friday average of 430). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 509 rentals observed at 6:00 PM on Friday, Nov 30, 2012 (80 higher than the 4-week Friday average of 430). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~729 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~582 rentals/hr). Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-08",
+    "weather_brief": "16 deg C, 85% humidity, Cloudy / Misty (4h wet weather)",
+    "predicted_total": 5191,
+    "typical_total": 4559,
+    "delta_vs_typical": 632,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,191 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Saturday, Dec 01, 2012 (632 more than the 4-week Saturday average of 4,559).",
+    "driver_bullets": [
+      "Direct 7-day copy from Saturday, Dec 01, 2012 (when weather was 14 deg C, 78% humidity, Cloudy / Misty)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (16 deg C, 85% humidity, Cloudy / Misty (4h wet weather))",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": 632.25
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (4 hours of rain or snow), which causes sharp, hard-to-time ridership drops."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 4
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 509,
+        "typical_rentals": 427,
+        "delta_vs_typical": 82,
+        "peak_driver_text": "Repeats the 509 rentals observed at 1:00 PM on Saturday, Dec 01, 2012 (82 higher than the 4-week Saturday average of 427). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 509 rentals observed at 1:00 PM on Saturday, Dec 01, 2012 (82 higher than the 4-week Saturday average of 427). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 15,
+        "hour_label": "3:00 PM",
+        "expected_rentals": 484,
+        "typical_rentals": 420,
+        "delta_vs_typical": 64,
+        "peak_driver_text": "Repeats the 484 rentals observed at 3:00 PM on Saturday, Dec 01, 2012 (64 higher than the 4-week Saturday average of 420). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 484 rentals observed at 3:00 PM on Saturday, Dec 01, 2012 (64 higher than the 4-week Saturday average of 420). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 14,
+        "hour_label": "2:00 PM",
+        "expected_rentals": 479,
+        "typical_rentals": 424,
+        "delta_vs_typical": 55,
+        "peak_driver_text": "Repeats the 479 rentals observed at 2:00 PM on Saturday, Dec 01, 2012 (55 higher than the 4-week Saturday average of 424). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 479 rentals observed at 2:00 PM on Saturday, Dec 01, 2012 (55 higher than the 4-week Saturday average of 424). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 1:00 PM (~509 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 12:00 PM. Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-09",
+    "weather_brief": "16 deg C, 86% humidity, Light Rain / Snow (12h wet weather)",
+    "predicted_total": 4649,
+    "typical_total": 4212,
+    "delta_vs_typical": 437,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **4,649 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Sunday, Dec 02, 2012 (437 more than the 4-week Sunday average of 4,212).",
+    "driver_bullets": [
+      "Direct 7-day copy from Sunday, Dec 02, 2012 (when weather was 14 deg C, 84% humidity, Cloudy / Misty (4h wet weather))",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (16 deg C, 86% humidity, Light Rain / Snow (12h wet weather))",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": 436.75
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (12 hours of rain or snow), which causes sharp, hard-to-time ridership drops."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 12
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 12,
+        "hour_label": "12:00 PM",
+        "expected_rentals": 520,
+        "typical_rentals": 417,
+        "delta_vs_typical": 103,
+        "peak_driver_text": "Repeats the 520 rentals observed at 12:00 PM on Sunday, Dec 02, 2012 (103 higher than the 4-week Sunday average of 417). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 520 rentals observed at 12:00 PM on Sunday, Dec 02, 2012 (103 higher than the 4-week Sunday average of 417). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 14,
+        "hour_label": "2:00 PM",
+        "expected_rentals": 473,
+        "typical_rentals": 403,
+        "delta_vs_typical": 70,
+        "peak_driver_text": "Repeats the 473 rentals observed at 2:00 PM on Sunday, Dec 02, 2012 (70 higher than the 4-week Sunday average of 403). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 473 rentals observed at 2:00 PM on Sunday, Dec 02, 2012 (70 higher than the 4-week Sunday average of 403). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 16,
+        "hour_label": "4:00 PM",
+        "expected_rentals": 443,
+        "typical_rentals": 370,
+        "delta_vs_typical": 74,
+        "peak_driver_text": "Repeats the 443 rentals observed at 4:00 PM on Sunday, Dec 02, 2012 (74 higher than the 4-week Sunday average of 370). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 443 rentals observed at 4:00 PM on Sunday, Dec 02, 2012 (74 higher than the 4-week Sunday average of 370). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 12:00 PM (~520 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 11:00 AM. Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-10",
+    "weather_brief": "19 deg C, 94% humidity, Cloudy / Misty (5h wet weather)",
+    "predicted_total": 6234,
+    "typical_total": 5520,
+    "delta_vs_typical": 714,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **6,234 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Monday, Dec 03, 2012 (714 more than the 4-week Monday average of 5,520).",
+    "driver_bullets": [
+      "Direct 7-day copy from Monday, Dec 03, 2012 (when weather was 18 deg C, 77% humidity, Cloudy / Misty)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (19 deg C, 94% humidity, Cloudy / Misty (5h wet weather))",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": 714.25
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (5 hours of rain or snow), which causes sharp, hard-to-time ridership drops."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 5
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 731,
+        "typical_rentals": 670,
+        "delta_vs_typical": 61,
+        "peak_driver_text": "Repeats the 731 rentals observed at 8:00 AM on Monday, Dec 03, 2012 (61 higher than the 4-week Monday average of 670). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 731 rentals observed at 8:00 AM on Monday, Dec 03, 2012 (61 higher than the 4-week Monday average of 670). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 708,
+        "typical_rentals": 630,
+        "delta_vs_typical": 78,
+        "peak_driver_text": "Repeats the 708 rentals observed at 5:00 PM on Monday, Dec 03, 2012 (78 higher than the 4-week Monday average of 630). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 708 rentals observed at 5:00 PM on Monday, Dec 03, 2012 (78 higher than the 4-week Monday average of 630). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 692,
+        "typical_rentals": 584,
+        "delta_vs_typical": 108,
+        "peak_driver_text": "Repeats the 692 rentals observed at 6:00 PM on Monday, Dec 03, 2012 (108 higher than the 4-week Monday average of 584). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 692 rentals observed at 6:00 PM on Monday, Dec 03, 2012 (108 higher than the 4-week Monday average of 584). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~731 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~708 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-11",
+    "weather_brief": "14 deg C, 58% humidity, Cloudy / Misty (4h wet weather)",
+    "predicted_total": 6606,
+    "typical_total": 5073,
+    "delta_vs_typical": 1533,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **6,606 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Tuesday, Dec 04, 2012 (1,533 more than the 4-week Tuesday average of 5,073).",
+    "driver_bullets": [
+      "Direct 7-day copy from Tuesday, Dec 04, 2012 (when weather was 19 deg C, 72% humidity, Cloudy / Misty (3h wet weather))",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (14 deg C, 58% humidity, Cloudy / Misty (4h wet weather))",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": 1532.75
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (4 hours of rain or snow), which causes sharp, hard-to-time ridership drops."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 4
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 743,
+        "typical_rentals": 617,
+        "delta_vs_typical": 126,
+        "peak_driver_text": "Repeats the 743 rentals observed at 5:00 PM on Tuesday, Dec 04, 2012 (126 higher than the 4-week Tuesday average of 617). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 743 rentals observed at 5:00 PM on Tuesday, Dec 04, 2012 (126 higher than the 4-week Tuesday average of 617). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 731,
+        "typical_rentals": 580,
+        "delta_vs_typical": 150,
+        "peak_driver_text": "Repeats the 731 rentals observed at 6:00 PM on Tuesday, Dec 04, 2012 (150 higher than the 4-week Tuesday average of 580). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 731 rentals observed at 6:00 PM on Tuesday, Dec 04, 2012 (150 higher than the 4-week Tuesday average of 580). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 721,
+        "typical_rentals": 524,
+        "delta_vs_typical": 197,
+        "peak_driver_text": "Repeats the 721 rentals observed at 8:00 AM on Tuesday, Dec 04, 2012 (197 higher than the 4-week Tuesday average of 524). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 721 rentals observed at 8:00 AM on Tuesday, Dec 04, 2012 (197 higher than the 4-week Tuesday average of 524). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~721 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~743 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-12",
+    "weather_brief": "13 deg C, 51% humidity, Cloudy / Misty",
+    "predicted_total": 5729,
+    "typical_total": 5380,
+    "delta_vs_typical": 349,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,729 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Wednesday, Dec 05, 2012 (349 more than the 4-week Wednesday average of 5,380).",
+    "driver_bullets": [
+      "Direct 7-day copy from Wednesday, Dec 05, 2012 (when weather was 19 deg C, 48% humidity, Cloudy / Misty)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (13 deg C, 51% humidity, Cloudy / Misty)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": 349.25
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Light rain or snow is expected during 2 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 759,
+        "typical_rentals": 686,
+        "delta_vs_typical": 73,
+        "peak_driver_text": "Repeats the 759 rentals observed at 8:00 AM on Wednesday, Dec 05, 2012 (73 higher than the 4-week Wednesday average of 686). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 759 rentals observed at 8:00 AM on Wednesday, Dec 05, 2012 (73 higher than the 4-week Wednesday average of 686). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 609,
+        "typical_rentals": 546,
+        "delta_vs_typical": 63,
+        "peak_driver_text": "Repeats the 609 rentals observed at 6:00 PM on Wednesday, Dec 05, 2012 (63 higher than the 4-week Wednesday average of 546). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 609 rentals observed at 6:00 PM on Wednesday, Dec 05, 2012 (63 higher than the 4-week Wednesday average of 546). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 605,
+        "typical_rentals": 567,
+        "delta_vs_typical": 38,
+        "peak_driver_text": "Repeats the 605 rentals observed at 5:00 PM on Wednesday, Dec 05, 2012 (38 higher than the 4-week Wednesday average of 567). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 605 rentals observed at 5:00 PM on Wednesday, Dec 05, 2012 (38 higher than the 4-week Wednesday average of 567). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~759 rentals/hr). Begin shifting bikes out of downtown docks by 4:00 PM before the 6:00 PM return peak (~609 rentals/hr). Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-13",
+    "weather_brief": "11 deg C, 46% humidity, Cloudy / Misty",
+    "predicted_total": 5375,
+    "typical_total": 5366,
+    "delta_vs_typical": 10,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,375 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Thursday, Dec 06, 2012 (10 more than the 4-week Thursday average of 5,366).",
+    "driver_bullets": [
+      "Direct 7-day copy from Thursday, Dec 06, 2012 (when weather was 10 deg C, 49% humidity, Cloudy / Misty)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (11 deg C, 46% humidity, Cloudy / Misty)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": 9.5
+    },
+    "confidence": {
+      "level": "High",
+      "reasons": [
+        "Normal calendar day with typical seasonal weather and steady recent ridership patterns."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 0
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 659,
+        "typical_rentals": 663,
+        "delta_vs_typical": -4,
+        "peak_driver_text": "Repeats the 659 rentals observed at 8:00 AM on Thursday, Dec 06, 2012 (4 lower than the 4-week Thursday average of 663). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 659 rentals observed at 8:00 AM on Thursday, Dec 06, 2012 (4 lower than the 4-week Thursday average of 663). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 617,
+        "typical_rentals": 583,
+        "delta_vs_typical": 34,
+        "peak_driver_text": "Repeats the 617 rentals observed at 5:00 PM on Thursday, Dec 06, 2012 (34 higher than the 4-week Thursday average of 583). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 617 rentals observed at 5:00 PM on Thursday, Dec 06, 2012 (34 higher than the 4-week Thursday average of 583). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 565,
+        "typical_rentals": 546,
+        "delta_vs_typical": 20,
+        "peak_driver_text": "Repeats the 565 rentals observed at 6:00 PM on Thursday, Dec 06, 2012 (20 higher than the 4-week Thursday average of 546). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 565 rentals observed at 6:00 PM on Thursday, Dec 06, 2012 (20 higher than the 4-week Thursday average of 546). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~659 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~617 rentals/hr)."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-14",
+    "weather_brief": "12 deg C, 62% humidity, Clear",
+    "predicted_total": 5008,
+    "typical_total": 5071,
+    "delta_vs_typical": -63,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,008 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Friday, Dec 07, 2012 (63 fewer than the 4-week Friday average of 5,071).",
+    "driver_bullets": [
+      "Direct 7-day copy from Friday, Dec 07, 2012 (when weather was 12 deg C, 81% humidity, Cloudy / Misty)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (12 deg C, 62% humidity, Clear)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": -63.0
+    },
+    "confidence": {
+      "level": "High",
+      "reasons": [
+        "Normal calendar day with typical seasonal weather and steady recent ridership patterns."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 0
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 568,
+        "typical_rentals": 508,
+        "delta_vs_typical": 60,
+        "peak_driver_text": "Repeats the 568 rentals observed at 5:00 PM on Friday, Dec 07, 2012 (60 higher than the 4-week Friday average of 508). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 568 rentals observed at 5:00 PM on Friday, Dec 07, 2012 (60 higher than the 4-week Friday average of 508). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 498,
+        "typical_rentals": 430,
+        "delta_vs_typical": 68,
+        "peak_driver_text": "Repeats the 498 rentals observed at 6:00 PM on Friday, Dec 07, 2012 (68 higher than the 4-week Friday average of 430). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 498 rentals observed at 6:00 PM on Friday, Dec 07, 2012 (68 higher than the 4-week Friday average of 430). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 441,
+        "typical_rentals": 494,
+        "delta_vs_typical": -53,
+        "peak_driver_text": "Repeats the 441 rentals observed at 8:00 AM on Friday, Dec 07, 2012 (53 lower than the 4-week Friday average of 494). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 441 rentals observed at 8:00 AM on Friday, Dec 07, 2012 (53 lower than the 4-week Friday average of 494). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~441 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~568 rentals/hr)."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-15",
+    "weather_brief": "13 deg C, 65% humidity, Cloudy / Misty",
+    "predicted_total": 5582,
+    "typical_total": 4670,
+    "delta_vs_typical": 912,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,582 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Saturday, Dec 08, 2012 (912 more than the 4-week Saturday average of 4,670).",
+    "driver_bullets": [
+      "Direct 7-day copy from Saturday, Dec 08, 2012 (when weather was 16 deg C, 85% humidity, Cloudy / Misty (4h wet weather))",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (13 deg C, 65% humidity, Cloudy / Misty)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": 912.25
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Light rain or snow is expected during 2 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 547,
+        "typical_rentals": 452,
+        "delta_vs_typical": 96,
+        "peak_driver_text": "Repeats the 547 rentals observed at 1:00 PM on Saturday, Dec 08, 2012 (96 higher than the 4-week Saturday average of 452). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 547 rentals observed at 1:00 PM on Saturday, Dec 08, 2012 (96 higher than the 4-week Saturday average of 452). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 14,
+        "hour_label": "2:00 PM",
+        "expected_rentals": 542,
+        "typical_rentals": 446,
+        "delta_vs_typical": 96,
+        "peak_driver_text": "Repeats the 542 rentals observed at 2:00 PM on Saturday, Dec 08, 2012 (96 higher than the 4-week Saturday average of 446). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 542 rentals observed at 2:00 PM on Saturday, Dec 08, 2012 (96 higher than the 4-week Saturday average of 446). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 15,
+        "hour_label": "3:00 PM",
+        "expected_rentals": 541,
+        "typical_rentals": 443,
+        "delta_vs_typical": 98,
+        "peak_driver_text": "Repeats the 541 rentals observed at 3:00 PM on Saturday, Dec 08, 2012 (98 higher than the 4-week Saturday average of 443). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 541 rentals observed at 3:00 PM on Saturday, Dec 08, 2012 (98 higher than the 4-week Saturday average of 443). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 1:00 PM (~547 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 12:00 PM. Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-16",
+    "weather_brief": "13 deg C, 83% humidity, Cloudy / Misty",
+    "predicted_total": 3228,
+    "typical_total": 3742,
+    "delta_vs_typical": -514,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **3,228 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Sunday, Dec 09, 2012 (514 fewer than the 4-week Sunday average of 3,742).",
+    "driver_bullets": [
+      "Direct 7-day copy from Sunday, Dec 09, 2012 (when weather was 16 deg C, 86% humidity, Light Rain / Snow (12h wet weather))",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (13 deg C, 83% humidity, Cloudy / Misty)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": -514.5
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Light rain or snow is expected during 2 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 12,
+        "hour_label": "12:00 PM",
+        "expected_rentals": 315,
+        "typical_rentals": 370,
+        "delta_vs_typical": -55,
+        "peak_driver_text": "Repeats the 315 rentals observed at 12:00 PM on Sunday, Dec 09, 2012 (55 lower than the 4-week Sunday average of 370). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 315 rentals observed at 12:00 PM on Sunday, Dec 09, 2012 (55 lower than the 4-week Sunday average of 370). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 285,
+        "typical_rentals": 340,
+        "delta_vs_typical": -54,
+        "peak_driver_text": "Repeats the 285 rentals observed at 1:00 PM on Sunday, Dec 09, 2012 (54 lower than the 4-week Sunday average of 340). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 285 rentals observed at 1:00 PM on Sunday, Dec 09, 2012 (54 lower than the 4-week Sunday average of 340). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 16,
+        "hour_label": "4:00 PM",
+        "expected_rentals": 253,
+        "typical_rentals": 324,
+        "delta_vs_typical": -71,
+        "peak_driver_text": "Repeats the 253 rentals observed at 4:00 PM on Sunday, Dec 09, 2012 (71 lower than the 4-week Sunday average of 324). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 253 rentals observed at 4:00 PM on Sunday, Dec 09, 2012 (71 lower than the 4-week Sunday average of 324). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 12:00 PM (~315 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 11:00 AM. Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-17",
+    "weather_brief": "14 deg C, 88% humidity, Cloudy / Misty",
+    "predicted_total": 5170,
+    "typical_total": 5498,
+    "delta_vs_typical": -328,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,170 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Monday, Dec 10, 2012 (328 fewer than the 4-week Monday average of 5,498).",
+    "driver_bullets": [
+      "Direct 7-day copy from Monday, Dec 10, 2012 (when weather was 19 deg C, 94% humidity, Cloudy / Misty (5h wet weather))",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (14 deg C, 88% humidity, Cloudy / Misty)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": -327.5
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Light rain or snow is expected during 2 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 616,
+        "typical_rentals": 624,
+        "delta_vs_typical": -8,
+        "peak_driver_text": "Repeats the 616 rentals observed at 5:00 PM on Monday, Dec 10, 2012 (8 lower than the 4-week Monday average of 624). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 616 rentals observed at 5:00 PM on Monday, Dec 10, 2012 (8 lower than the 4-week Monday average of 624). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 584,
+        "typical_rentals": 654,
+        "delta_vs_typical": -70,
+        "peak_driver_text": "Repeats the 584 rentals observed at 8:00 AM on Monday, Dec 10, 2012 (70 lower than the 4-week Monday average of 654). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 584 rentals observed at 8:00 AM on Monday, Dec 10, 2012 (70 lower than the 4-week Monday average of 654). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 564,
+        "typical_rentals": 589,
+        "delta_vs_typical": -25,
+        "peak_driver_text": "Repeats the 564 rentals observed at 6:00 PM on Monday, Dec 10, 2012 (25 lower than the 4-week Monday average of 589). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 564 rentals observed at 6:00 PM on Monday, Dec 10, 2012 (25 lower than the 4-week Monday average of 589). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~584 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~616 rentals/hr). Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-18",
+    "weather_brief": "18 deg C, 71% humidity, Clear",
+    "predicted_total": 5501,
+    "typical_total": 5425,
+    "delta_vs_typical": 76,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,501 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Tuesday, Dec 11, 2012 (76 more than the 4-week Tuesday average of 5,425).",
+    "driver_bullets": [
+      "Direct 7-day copy from Tuesday, Dec 11, 2012 (when weather was 14 deg C, 58% humidity, Cloudy / Misty (4h wet weather))",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (18 deg C, 71% humidity, Clear)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": 76.0
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Light rain or snow is expected during 1 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 1
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 724,
+        "typical_rentals": 652,
+        "delta_vs_typical": 72,
+        "peak_driver_text": "Repeats the 724 rentals observed at 8:00 AM on Tuesday, Dec 11, 2012 (72 higher than the 4-week Tuesday average of 652). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 724 rentals observed at 8:00 AM on Tuesday, Dec 11, 2012 (72 higher than the 4-week Tuesday average of 652). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 601,
+        "typical_rentals": 615,
+        "delta_vs_typical": -14,
+        "peak_driver_text": "Repeats the 601 rentals observed at 5:00 PM on Tuesday, Dec 11, 2012 (14 lower than the 4-week Tuesday average of 615). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 601 rentals observed at 5:00 PM on Tuesday, Dec 11, 2012 (14 lower than the 4-week Tuesday average of 615). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 546,
+        "typical_rentals": 577,
+        "delta_vs_typical": -31,
+        "peak_driver_text": "Repeats the 546 rentals observed at 6:00 PM on Tuesday, Dec 11, 2012 (31 lower than the 4-week Tuesday average of 577). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 546 rentals observed at 6:00 PM on Tuesday, Dec 11, 2012 (31 lower than the 4-week Tuesday average of 577). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~724 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~601 rentals/hr). Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-19",
+    "weather_brief": "13 deg C, 70% humidity, Clear",
+    "predicted_total": 5319,
+    "typical_total": 5451,
+    "delta_vs_typical": -132,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,319 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Wednesday, Dec 12, 2012 (132 fewer than the 4-week Wednesday average of 5,451).",
+    "driver_bullets": [
+      "Direct 7-day copy from Wednesday, Dec 12, 2012 (when weather was 13 deg C, 51% humidity, Cloudy / Misty)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (13 deg C, 70% humidity, Clear)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": -131.75
+    },
+    "confidence": {
+      "level": "High",
+      "reasons": [
+        "Normal calendar day with typical seasonal weather and steady recent ridership patterns."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 0
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 688,
+        "typical_rentals": 708,
+        "delta_vs_typical": -20,
+        "peak_driver_text": "Repeats the 688 rentals observed at 8:00 AM on Wednesday, Dec 12, 2012 (20 lower than the 4-week Wednesday average of 708). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 688 rentals observed at 8:00 AM on Wednesday, Dec 12, 2012 (20 lower than the 4-week Wednesday average of 708). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 561,
+        "typical_rentals": 578,
+        "delta_vs_typical": -17,
+        "peak_driver_text": "Repeats the 561 rentals observed at 5:00 PM on Wednesday, Dec 12, 2012 (17 lower than the 4-week Wednesday average of 578). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 561 rentals observed at 5:00 PM on Wednesday, Dec 12, 2012 (17 lower than the 4-week Wednesday average of 578). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 540,
+        "typical_rentals": 564,
+        "delta_vs_typical": -24,
+        "peak_driver_text": "Repeats the 540 rentals observed at 6:00 PM on Wednesday, Dec 12, 2012 (24 lower than the 4-week Wednesday average of 564). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 540 rentals observed at 6:00 PM on Wednesday, Dec 12, 2012 (24 lower than the 4-week Wednesday average of 564). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~688 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~561 rentals/hr)."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-20",
+    "weather_brief": "12 deg C, 59% humidity, Cloudy / Misty (6h wet weather)",
+    "predicted_total": 5532,
+    "typical_total": 5419,
+    "delta_vs_typical": 113,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,532 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Thursday, Dec 13, 2012 (113 more than the 4-week Thursday average of 5,419).",
+    "driver_bullets": [
+      "Direct 7-day copy from Thursday, Dec 13, 2012 (when weather was 11 deg C, 46% humidity, Cloudy / Misty)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (12 deg C, 59% humidity, Cloudy / Misty (6h wet weather))",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": 112.75
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (6 hours of rain or snow), which causes sharp, hard-to-time ridership drops."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 6
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 679,
+        "typical_rentals": 666,
+        "delta_vs_typical": 13,
+        "peak_driver_text": "Repeats the 679 rentals observed at 8:00 AM on Thursday, Dec 13, 2012 (13 higher than the 4-week Thursday average of 666). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 679 rentals observed at 8:00 AM on Thursday, Dec 13, 2012 (13 higher than the 4-week Thursday average of 666). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 550,
+        "typical_rentals": 573,
+        "delta_vs_typical": -23,
+        "peak_driver_text": "Repeats the 550 rentals observed at 5:00 PM on Thursday, Dec 13, 2012 (23 lower than the 4-week Thursday average of 573). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 550 rentals observed at 5:00 PM on Thursday, Dec 13, 2012 (23 lower than the 4-week Thursday average of 573). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 466,
+        "typical_rentals": 535,
+        "delta_vs_typical": -69,
+        "peak_driver_text": "Repeats the 466 rentals observed at 6:00 PM on Thursday, Dec 13, 2012 (69 lower than the 4-week Thursday average of 535). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 466 rentals observed at 6:00 PM on Thursday, Dec 13, 2012 (69 lower than the 4-week Thursday average of 535). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~679 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~550 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-21",
+    "weather_brief": "13 deg C, 49% humidity, Cloudy / Misty (5h wet weather)",
+    "predicted_total": 5611,
+    "typical_total": 5049,
+    "delta_vs_typical": 562,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,611 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Friday, Dec 14, 2012 (562 more than the 4-week Friday average of 5,049).",
+    "driver_bullets": [
+      "Direct 7-day copy from Friday, Dec 14, 2012 (when weather was 12 deg C, 62% humidity, Clear)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (13 deg C, 49% humidity, Cloudy / Misty (5h wet weather))",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": 561.75
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (5 hours of rain or snow), which causes sharp, hard-to-time ridership drops.",
+        "Tomorrow's weather combination sits outside 95% of historical days."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 5
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 636,
+        "typical_rentals": 475,
+        "delta_vs_typical": 161,
+        "peak_driver_text": "Repeats the 636 rentals observed at 8:00 AM on Friday, Dec 14, 2012 (161 higher than the 4-week Friday average of 475). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 636 rentals observed at 8:00 AM on Friday, Dec 14, 2012 (161 higher than the 4-week Friday average of 475). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 622,
+        "typical_rentals": 518,
+        "delta_vs_typical": 104,
+        "peak_driver_text": "Repeats the 622 rentals observed at 5:00 PM on Friday, Dec 14, 2012 (104 higher than the 4-week Friday average of 518). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 622 rentals observed at 5:00 PM on Friday, Dec 14, 2012 (104 higher than the 4-week Friday average of 518). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 455,
+        "typical_rentals": 418,
+        "delta_vs_typical": 38,
+        "peak_driver_text": "Repeats the 455 rentals observed at 6:00 PM on Friday, Dec 14, 2012 (38 higher than the 4-week Friday average of 418). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 455 rentals observed at 6:00 PM on Friday, Dec 14, 2012 (38 higher than the 4-week Friday average of 418). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~636 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~622 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-22",
+    "weather_brief": "12 deg C, 51% humidity, Clear",
+    "predicted_total": 5047,
+    "typical_total": 4524,
+    "delta_vs_typical": 523,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,047 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Saturday, Dec 15, 2012 (523 more than the 4-week Saturday average of 4,524).",
+    "driver_bullets": [
+      "Direct 7-day copy from Saturday, Dec 15, 2012 (when weather was 13 deg C, 65% humidity, Cloudy / Misty)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (12 deg C, 51% humidity, Clear)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": 522.75
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Unusually strong wind gusts are in the forecast.",
+        "Tomorrow's weather combination sits outside 95% of historical days."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 0
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 456,
+        "typical_rentals": 434,
+        "delta_vs_typical": 22,
+        "peak_driver_text": "Repeats the 456 rentals observed at 1:00 PM on Saturday, Dec 15, 2012 (22 higher than the 4-week Saturday average of 434). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 456 rentals observed at 1:00 PM on Saturday, Dec 15, 2012 (22 higher than the 4-week Saturday average of 434). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 12,
+        "hour_label": "12:00 PM",
+        "expected_rentals": 453,
+        "typical_rentals": 396,
+        "delta_vs_typical": 57,
+        "peak_driver_text": "Repeats the 453 rentals observed at 12:00 PM on Saturday, Dec 15, 2012 (57 higher than the 4-week Saturday average of 396). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 453 rentals observed at 12:00 PM on Saturday, Dec 15, 2012 (57 higher than the 4-week Saturday average of 396). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 15,
+        "hour_label": "3:00 PM",
+        "expected_rentals": 447,
+        "typical_rentals": 418,
+        "delta_vs_typical": 30,
+        "peak_driver_text": "Repeats the 447 rentals observed at 3:00 PM on Saturday, Dec 15, 2012 (30 higher than the 4-week Saturday average of 418). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 447 rentals observed at 3:00 PM on Saturday, Dec 15, 2012 (30 higher than the 4-week Saturday average of 418). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 1:00 PM (~456 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 11:00 AM. Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-23",
+    "weather_brief": "8 deg C, 60% humidity, Clear",
+    "predicted_total": 3786,
+    "typical_total": 3522,
+    "delta_vs_typical": 264,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **3,786 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Sunday, Dec 16, 2012 (264 more than the 4-week Sunday average of 3,522).",
+    "driver_bullets": [
+      "Direct 7-day copy from Sunday, Dec 16, 2012 (when weather was 13 deg C, 83% humidity, Cloudy / Misty)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (8 deg C, 60% humidity, Clear)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": 264.25
+    },
+    "confidence": {
+      "level": "Moderate",
+      "reasons": [
+        "Unusually cold forecast (8 deg C, among the coldest 5% of days)."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 0
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 12,
+        "hour_label": "12:00 PM",
+        "expected_rentals": 417,
+        "typical_rentals": 364,
+        "delta_vs_typical": 54,
+        "peak_driver_text": "Repeats the 417 rentals observed at 12:00 PM on Sunday, Dec 16, 2012 (54 higher than the 4-week Sunday average of 364). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 417 rentals observed at 12:00 PM on Sunday, Dec 16, 2012 (54 higher than the 4-week Sunday average of 364). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 16,
+        "hour_label": "4:00 PM",
+        "expected_rentals": 400,
+        "typical_rentals": 331,
+        "delta_vs_typical": 69,
+        "peak_driver_text": "Repeats the 400 rentals observed at 4:00 PM on Sunday, Dec 16, 2012 (69 higher than the 4-week Sunday average of 331). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 400 rentals observed at 4:00 PM on Sunday, Dec 16, 2012 (69 higher than the 4-week Sunday average of 331). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 356,
+        "typical_rentals": 317,
+        "delta_vs_typical": 39,
+        "peak_driver_text": "Repeats the 356 rentals observed at 1:00 PM on Sunday, Dec 16, 2012 (39 higher than the 4-week Sunday average of 317). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 356 rentals observed at 1:00 PM on Sunday, Dec 16, 2012 (39 higher than the 4-week Sunday average of 317). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 12:00 PM (~417 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 11:00 AM. Monitor morning dock utilization closely in case weather or post-holiday travel shifts demand."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-24",
+    "weather_brief": "8 deg C, 67% humidity, Light Rain / Snow (8h wet weather)",
+    "predicted_total": 4585,
+    "typical_total": 5269,
+    "delta_vs_typical": -684,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **4,585 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Monday, Dec 17, 2012 (684 fewer than the 4-week Monday average of 5,269).",
+    "driver_bullets": [
+      "Direct 7-day copy from Monday, Dec 17, 2012 (when weather was 14 deg C, 88% humidity, Cloudy / Misty)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (8 deg C, 67% humidity, Light Rain / Snow (8h wet weather))",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": -684.0
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Today is the eve of a major holiday, when many offices close early even though standard calendars list it as a workday.",
+        "Severe weather forecast (8 hours of rain or snow), which causes sharp, hard-to-time ridership drops.",
+        "Unusually cold forecast (8 deg C, among the coldest 5% of days)."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": true,
+      "was_yesterday_holiday": false,
+      "rain_hours": 8
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 592,
+        "typical_rentals": 636,
+        "delta_vs_typical": -44,
+        "peak_driver_text": "Repeats the 592 rentals observed at 8:00 AM on Monday, Dec 17, 2012 (44 lower than the 4-week Monday average of 636). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 592 rentals observed at 8:00 AM on Monday, Dec 17, 2012 (44 lower than the 4-week Monday average of 636). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 507,
+        "typical_rentals": 571,
+        "delta_vs_typical": -64,
+        "peak_driver_text": "Repeats the 507 rentals observed at 6:00 PM on Monday, Dec 17, 2012 (64 lower than the 4-week Monday average of 571). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 507 rentals observed at 6:00 PM on Monday, Dec 17, 2012 (64 lower than the 4-week Monday average of 571). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 495,
+        "typical_rentals": 593,
+        "delta_vs_typical": -98,
+        "peak_driver_text": "Repeats the 495 rentals observed at 5:00 PM on Monday, Dec 17, 2012 (98 lower than the 4-week Monday average of 593). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 495 rentals observed at 5:00 PM on Monday, Dec 17, 2012 (98 lower than the 4-week Monday average of 593). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~592 rentals/hr). Begin shifting bikes out of downtown docks by 4:00 PM before the 6:00 PM return peak (~507 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-25",
+    "weather_brief": "11 deg C, 79% humidity, Cloudy / Misty",
+    "predicted_total": 5557,
+    "typical_total": 5406,
+    "delta_vs_typical": 151,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,557 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Tuesday, Dec 18, 2012 (151 more than the 4-week Tuesday average of 5,406).",
+    "driver_bullets": [
+      "Direct 7-day copy from Tuesday, Dec 18, 2012 (when weather was 18 deg C, 71% humidity, Clear)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (11 deg C, 79% humidity, Cloudy / Misty)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": 151.25
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Today is a major public holiday, a rare calendar regime seen only once per year in training history.",
+        "Light rain or snow is expected during 2 hour(s) of the day."
+      ],
+      "is_holiday": true,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 662,
+        "typical_rentals": 652,
+        "delta_vs_typical": 10,
+        "peak_driver_text": "Repeats the 662 rentals observed at 8:00 AM on Tuesday, Dec 18, 2012 (10 higher than the 4-week Tuesday average of 652). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 662 rentals observed at 8:00 AM on Tuesday, Dec 18, 2012 (10 higher than the 4-week Tuesday average of 652). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 572,
+        "typical_rentals": 611,
+        "delta_vs_typical": -39,
+        "peak_driver_text": "Repeats the 572 rentals observed at 5:00 PM on Tuesday, Dec 18, 2012 (39 lower than the 4-week Tuesday average of 611). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 572 rentals observed at 5:00 PM on Tuesday, Dec 18, 2012 (39 lower than the 4-week Tuesday average of 611). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 525,
+        "typical_rentals": 571,
+        "delta_vs_typical": -46,
+        "peak_driver_text": "Repeats the 525 rentals observed at 6:00 PM on Tuesday, Dec 18, 2012 (46 lower than the 4-week Tuesday average of 571). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 525 rentals observed at 6:00 PM on Tuesday, Dec 18, 2012 (46 lower than the 4-week Tuesday average of 571). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~662 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~572 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-26",
+    "weather_brief": "12 deg C, 90% humidity, Light Rain / Snow (11h wet weather)",
+    "predicted_total": 5267,
+    "typical_total": 5394,
+    "delta_vs_typical": -127,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **5,267 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Wednesday, Dec 19, 2012 (127 fewer than the 4-week Wednesday average of 5,394).",
+    "driver_bullets": [
+      "Direct 7-day copy from Wednesday, Dec 19, 2012 (when weather was 13 deg C, 70% humidity, Clear)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (12 deg C, 90% humidity, Light Rain / Snow (11h wet weather))",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": -126.75
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Yesterday was a public holiday, so recent-day ridership signals reflect holiday travel rather than a typical workday.",
+        "Severe weather forecast (11 hours of rain or snow), which causes sharp, hard-to-time ridership drops."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": true,
+      "rain_hours": 11
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 678,
+        "typical_rentals": 704,
+        "delta_vs_typical": -26,
+        "peak_driver_text": "Repeats the 678 rentals observed at 8:00 AM on Wednesday, Dec 19, 2012 (26 lower than the 4-week Wednesday average of 704). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 678 rentals observed at 8:00 AM on Wednesday, Dec 19, 2012 (26 lower than the 4-week Wednesday average of 704). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 569,
+        "typical_rentals": 565,
+        "delta_vs_typical": 4,
+        "peak_driver_text": "Repeats the 569 rentals observed at 6:00 PM on Wednesday, Dec 19, 2012 (4 higher than the 4-week Wednesday average of 565). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 569 rentals observed at 6:00 PM on Wednesday, Dec 19, 2012 (4 higher than the 4-week Wednesday average of 565). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 562,
+        "typical_rentals": 573,
+        "delta_vs_typical": -11,
+        "peak_driver_text": "Repeats the 562 rentals observed at 5:00 PM on Wednesday, Dec 19, 2012 (11 lower than the 4-week Wednesday average of 573). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 562 rentals observed at 5:00 PM on Wednesday, Dec 19, 2012 (11 lower than the 4-week Wednesday average of 573). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~678 rentals/hr). Begin shifting bikes out of downtown docks by 4:00 PM before the 6:00 PM return peak (~569 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-27",
+    "weather_brief": "11 deg C, 60% humidity, Cloudy / Misty (4h wet weather)",
+    "predicted_total": 4128,
+    "typical_total": 5090,
+    "delta_vs_typical": -962,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **4,128 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Thursday, Dec 20, 2012 (962 fewer than the 4-week Thursday average of 5,090).",
+    "driver_bullets": [
+      "Direct 7-day copy from Thursday, Dec 20, 2012 (when weather was 12 deg C, 59% humidity, Cloudy / Misty (6h wet weather))",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (11 deg C, 60% humidity, Cloudy / Misty (4h wet weather))",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": -962.1666666666661
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (4 hours of rain or snow), which causes sharp, hard-to-time ridership drops.",
+        "Unusually strong wind gusts are in the forecast.",
+        "Model forecast errors over the past 7 days have been higher than usual."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 4
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 599,
+        "typical_rentals": 654,
+        "delta_vs_typical": -55,
+        "peak_driver_text": "Repeats the 599 rentals observed at 8:00 AM on Thursday, Dec 20, 2012 (55 lower than the 4-week Thursday average of 654). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 599 rentals observed at 8:00 AM on Thursday, Dec 20, 2012 (55 lower than the 4-week Thursday average of 654). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 475,
+        "typical_rentals": 551,
+        "delta_vs_typical": -76,
+        "peak_driver_text": "Repeats the 475 rentals observed at 5:00 PM on Thursday, Dec 20, 2012 (76 lower than the 4-week Thursday average of 551). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 475 rentals observed at 5:00 PM on Thursday, Dec 20, 2012 (76 lower than the 4-week Thursday average of 551). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 18,
+        "hour_label": "6:00 PM",
+        "expected_rentals": 381,
+        "typical_rentals": 487,
+        "delta_vs_typical": -106,
+        "peak_driver_text": "Repeats the 381 rentals observed at 6:00 PM on Thursday, Dec 20, 2012 (106 lower than the 4-week Thursday average of 487). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 381 rentals observed at 6:00 PM on Thursday, Dec 20, 2012 (106 lower than the 4-week Thursday average of 487). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~599 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~475 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-28",
+    "weather_brief": "11 deg C, 67% humidity, Cloudy / Misty",
+    "predicted_total": 3623,
+    "typical_total": 4978,
+    "delta_vs_typical": -1354,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **3,623 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Friday, Dec 21, 2012 (1,354 fewer than the 4-week Friday average of 4,978).",
+    "driver_bullets": [
+      "Direct 7-day copy from Friday, Dec 21, 2012 (when weather was 13 deg C, 49% humidity, Cloudy / Misty (5h wet weather))",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (11 deg C, 67% humidity, Cloudy / Misty)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": -1354.5
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Light rain or snow is expected during 1 hour(s) of the day.",
+        "Model forecast errors over the past 7 days have been higher than usual."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 1
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 8,
+        "hour_label": "8:00 AM",
+        "expected_rentals": 472,
+        "typical_rentals": 570,
+        "delta_vs_typical": -98,
+        "peak_driver_text": "Repeats the 472 rentals observed at 8:00 AM on Friday, Dec 21, 2012 (98 lower than the 4-week Friday average of 570). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 472 rentals observed at 8:00 AM on Friday, Dec 21, 2012 (98 lower than the 4-week Friday average of 570). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 17,
+        "hour_label": "5:00 PM",
+        "expected_rentals": 321,
+        "typical_rentals": 523,
+        "delta_vs_typical": -202,
+        "peak_driver_text": "Repeats the 321 rentals observed at 5:00 PM on Friday, Dec 21, 2012 (202 lower than the 4-week Friday average of 523). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 321 rentals observed at 5:00 PM on Friday, Dec 21, 2012 (202 lower than the 4-week Friday average of 523). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 16,
+        "hour_label": "4:00 PM",
+        "expected_rentals": 281,
+        "typical_rentals": 370,
+        "delta_vs_typical": -88,
+        "peak_driver_text": "Repeats the 281 rentals observed at 4:00 PM on Friday, Dec 21, 2012 (88 lower than the 4-week Friday average of 370). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 281 rentals observed at 4:00 PM on Friday, Dec 21, 2012 (88 lower than the 4-week Friday average of 370). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Two-wave commuter day: pre-position bikes at residential and transit hubs by 7:00 AM ahead of the 8:00 AM rush (~472 rentals/hr). Begin shifting bikes out of downtown docks by 3:00 PM before the 5:00 PM return peak (~321 rentals/hr). Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-29",
+    "weather_brief": "9 deg C, 75% humidity, Cloudy / Misty (5h wet weather)",
+    "predicted_total": 1749,
+    "typical_total": 4392,
+    "delta_vs_typical": -2643,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **1,749 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Saturday, Dec 22, 2012 (2,643 fewer than the 4-week Saturday average of 4,392).",
+    "driver_bullets": [
+      "Direct 7-day copy from Saturday, Dec 22, 2012 (when weather was 12 deg C, 51% humidity, Clear)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (9 deg C, 75% humidity, Cloudy / Misty (5h wet weather))",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": -2643.25
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Severe weather forecast (5 hours of rain or snow), which causes sharp, hard-to-time ridership drops.",
+        "Model forecast errors over the past 7 days have been higher than usual."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 5
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 14,
+        "hour_label": "2:00 PM",
+        "expected_rentals": 161,
+        "typical_rentals": 402,
+        "delta_vs_typical": -241,
+        "peak_driver_text": "Repeats the 161 rentals observed at 2:00 PM on Saturday, Dec 22, 2012 (241 lower than the 4-week Saturday average of 402). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 161 rentals observed at 2:00 PM on Saturday, Dec 22, 2012 (241 lower than the 4-week Saturday average of 402). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 11,
+        "hour_label": "11:00 AM",
+        "expected_rentals": 159,
+        "typical_rentals": 337,
+        "delta_vs_typical": -178,
+        "peak_driver_text": "Repeats the 159 rentals observed at 11:00 AM on Saturday, Dec 22, 2012 (178 lower than the 4-week Saturday average of 337). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 159 rentals observed at 11:00 AM on Saturday, Dec 22, 2012 (178 lower than the 4-week Saturday average of 337). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 158,
+        "typical_rentals": 418,
+        "delta_vs_typical": -260,
+        "peak_driver_text": "Repeats the 158 rentals observed at 1:00 PM on Saturday, Dec 22, 2012 (260 lower than the 4-week Saturday average of 418). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 158 rentals observed at 1:00 PM on Saturday, Dec 22, 2012 (260 lower than the 4-week Saturday average of 418). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 2:00 PM (~161 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 10:00 AM. Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-30",
+    "weather_brief": "9 deg C, 50% humidity, Cloudy / Misty",
+    "predicted_total": 1787,
+    "typical_total": 3362,
+    "delta_vs_typical": -1576,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **1,787 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Sunday, Dec 23, 2012 (1,576 fewer than the 4-week Sunday average of 3,362).",
+    "driver_bullets": [
+      "Direct 7-day copy from Sunday, Dec 23, 2012 (when weather was 8 deg C, 60% humidity, Clear)",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (9 deg C, 50% humidity, Cloudy / Misty)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": -1575.5
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Light rain or snow is expected during 1 hour(s) of the day.",
+        "Unusually strong wind gusts are in the forecast."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": false,
+      "was_yesterday_holiday": false,
+      "rain_hours": 1
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 12,
+        "hour_label": "12:00 PM",
+        "expected_rentals": 196,
+        "typical_rentals": 362,
+        "delta_vs_typical": -166,
+        "peak_driver_text": "Repeats the 196 rentals observed at 12:00 PM on Sunday, Dec 23, 2012 (166 lower than the 4-week Sunday average of 362). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 196 rentals observed at 12:00 PM on Sunday, Dec 23, 2012 (166 lower than the 4-week Sunday average of 362). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 16,
+        "hour_label": "4:00 PM",
+        "expected_rentals": 190,
+        "typical_rentals": 322,
+        "delta_vs_typical": -132,
+        "peak_driver_text": "Repeats the 190 rentals observed at 4:00 PM on Sunday, Dec 23, 2012 (132 lower than the 4-week Sunday average of 322). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 190 rentals observed at 4:00 PM on Sunday, Dec 23, 2012 (132 lower than the 4-week Sunday average of 322). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 13,
+        "hour_label": "1:00 PM",
+        "expected_rentals": 186,
+        "typical_rentals": 314,
+        "delta_vs_typical": -128,
+        "peak_driver_text": "Repeats the 186 rentals observed at 1:00 PM on Sunday, Dec 23, 2012 (128 lower than the 4-week Sunday average of 314). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 186 rentals observed at 1:00 PM on Sunday, Dec 23, 2012 (128 lower than the 4-week Sunday average of 314). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 12:00 PM (~196 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 11:00 AM. Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  },
+  {
+    "model_name": "Seasonal Naive (Last Week)",
+    "date": "2012-12-31",
+    "weather_brief": "10 deg C, 54% humidity, Cloudy / Misty",
+    "predicted_total": 925,
+    "typical_total": 5269,
+    "delta_vs_typical": -4344,
+    "clipping_floor_adj_delta": 0.0,
+    "max_additivity_error": 0.0,
+    "day_summary": "This baseline forecasts **925 rentals** solely by repeating the exact hour-by-hour counts recorded 7 days ago on Monday, Dec 24, 2012 (4,344 fewer than the 4-week Monday average of 5,269).",
+    "driver_bullets": [
+      "Direct 7-day copy from Monday, Dec 24, 2012 (when weather was 8 deg C, 67% humidity, Light Rain / Snow (8h wet weather))",
+      "Weather forecast ignored: does not adjust for tomorrow's forecast (10 deg C, 54% humidity, Cloudy / Misty)",
+      "Calendar changes ignored: does not adjust for public holidays or holiday-eve commuting drops"
+    ],
+    "concept_deltas": {
+      "Recent Ridership Trend": -4344.0
+    },
+    "confidence": {
+      "level": "Low",
+      "reasons": [
+        "Today is the eve of a major holiday, when many offices close early even though standard calendars list it as a workday.",
+        "Light rain or snow is expected during 2 hour(s) of the day."
+      ],
+      "is_holiday": false,
+      "is_holiday_eve": true,
+      "was_yesterday_holiday": false,
+      "rain_hours": 2
+    },
+    "post_holiday_callout": null,
+    "peak_hours": [
+      {
+        "rank": 1,
+        "hour": 12,
+        "hour_label": "12:00 PM",
+        "expected_rentals": 135,
+        "typical_rentals": 221,
+        "delta_vs_typical": -86,
+        "peak_driver_text": "Repeats the 135 rentals observed at 12:00 PM on Monday, Dec 24, 2012 (86 lower than the 4-week Monday average of 221). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 135 rentals observed at 12:00 PM on Monday, Dec 24, 2012 (86 lower than the 4-week Monday average of 221). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 2,
+        "hour": 11,
+        "hour_label": "11:00 AM",
+        "expected_rentals": 124,
+        "typical_rentals": 167,
+        "delta_vs_typical": -43,
+        "peak_driver_text": "Repeats the 124 rentals observed at 11:00 AM on Monday, Dec 24, 2012 (43 lower than the 4-week Monday average of 167). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 124 rentals observed at 11:00 AM on Monday, Dec 24, 2012 (43 lower than the 4-week Monday average of 167). No weather or holiday adjustment is applied."
+      },
+      {
+        "rank": 3,
+        "hour": 10,
+        "hour_label": "10:00 AM",
+        "expected_rentals": 103,
+        "typical_rentals": 138,
+        "delta_vs_typical": -35,
+        "peak_driver_text": "Repeats the 103 rentals observed at 10:00 AM on Monday, Dec 24, 2012 (35 lower than the 4-week Monday average of 138). No weather or holiday adjustment is applied.",
+        "delta_driver_text": "Copied directly from 7 days earlier.",
+        "full_text": "Repeats the 103 rentals observed at 10:00 AM on Monday, Dec 24, 2012 (35 lower than the 4-week Monday average of 138). No weather or holiday adjustment is applied."
+      }
+    ],
+    "rebalancing_advice": "Single midday demand wave peaking around 12:00 PM (~135 rentals/hr). Complete primary rebalancing into parks, retail corridors, and central stations before 9:00 AM. Because forecast confidence is low today, hold back one flexible standby truck to respond to live dock levels rather than committing full commuter-capacity staging."
+  }
+]

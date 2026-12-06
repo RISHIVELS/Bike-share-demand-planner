@@ -1,0 +1,271 @@
+{
+  "val_window": "2012-11-06 to 2012-12-03",
+  "best_config": {
+    "history_days": null,
+    "lag_mode": "none",
+    "max_depth": 6,
+    "num_leaves": 31,
+    "min_child_samples": 20,
+    "learning_rate": 0.1,
+    "n_estimators": 200,
+    "objective": "regression"
+  },
+  "best_val_mae": 44.561,
+  "best_val_rmse": 71.399,
+  "experiments": [
+    {
+      "setting": "1. History Window",
+      "candidate": "90 days",
+      "val_mae": 62.096,
+      "val_rmse": 100.758,
+      "runtime_sec": 1.88,
+      "config": {
+        "history_days": 90,
+        "lag_mode": "extended",
+        "max_depth": 6,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "learning_rate": 0.05,
+        "n_estimators": 350,
+        "objective": "regression"
+      }
+    },
+    {
+      "setting": "1. History Window",
+      "candidate": "180 days",
+      "val_mae": 57.766,
+      "val_rmse": 91.719,
+      "runtime_sec": 3.07,
+      "config": {
+        "history_days": 180,
+        "lag_mode": "extended",
+        "max_depth": 6,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "learning_rate": 0.05,
+        "n_estimators": 350,
+        "objective": "regression"
+      }
+    },
+    {
+      "setting": "1. History Window",
+      "candidate": "365 days",
+      "val_mae": 51.741,
+      "val_rmse": 81.965,
+      "runtime_sec": 3.65,
+      "config": {
+        "history_days": 365,
+        "lag_mode": "extended",
+        "max_depth": 6,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "learning_rate": 0.05,
+        "n_estimators": 350,
+        "objective": "regression"
+      }
+    },
+    {
+      "setting": "1. History Window",
+      "candidate": "Full expanding history",
+      "val_mae": 50.92,
+      "val_rmse": 81.163,
+      "runtime_sec": 3.85,
+      "config": {
+        "history_days": null,
+        "lag_mode": "extended",
+        "max_depth": 6,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "learning_rate": 0.05,
+        "n_estimators": 350,
+        "objective": "regression"
+      }
+    },
+    {
+      "setting": "2. Lag & Rolling Features",
+      "candidate": "No Lags (Calendar + Weather)",
+      "val_mae": 46.224,
+      "val_rmse": 73.98,
+      "runtime_sec": 2.7,
+      "config": {
+        "history_days": null,
+        "lag_mode": "none",
+        "max_depth": 6,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "learning_rate": 0.05,
+        "n_estimators": 350,
+        "objective": "regression"
+      }
+    },
+    {
+      "setting": "2. Lag & Rolling Features",
+      "candidate": "Basic Lags (24h, 168h)",
+      "val_mae": 48.824,
+      "val_rmse": 76.272,
+      "runtime_sec": 2.97,
+      "config": {
+        "history_days": null,
+        "lag_mode": "basic",
+        "max_depth": 6,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "learning_rate": 0.05,
+        "n_estimators": 350,
+        "objective": "regression"
+      }
+    },
+    {
+      "setting": "2. Lag & Rolling Features",
+      "candidate": "Extended Lags + Rolling",
+      "val_mae": 50.92,
+      "val_rmse": 81.163,
+      "runtime_sec": 3.12,
+      "config": {
+        "history_days": null,
+        "lag_mode": "extended",
+        "max_depth": 6,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "learning_rate": 0.05,
+        "n_estimators": 350,
+        "objective": "regression"
+      }
+    },
+    {
+      "setting": "3. Tree Complexity",
+      "candidate": "Shallow (depth=4, leaves=15)",
+      "val_mae": 55.28,
+      "val_rmse": 82.283,
+      "runtime_sec": 1.6,
+      "config": {
+        "history_days": null,
+        "lag_mode": "none",
+        "max_depth": 4,
+        "num_leaves": 15,
+        "min_child_samples": 40,
+        "learning_rate": 0.05,
+        "n_estimators": 350,
+        "objective": "regression"
+      }
+    },
+    {
+      "setting": "3. Tree Complexity",
+      "candidate": "Medium (depth=6, leaves=31)",
+      "val_mae": 46.224,
+      "val_rmse": 73.98,
+      "runtime_sec": 2.58,
+      "config": {
+        "history_days": null,
+        "lag_mode": "none",
+        "max_depth": 6,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "learning_rate": 0.05,
+        "n_estimators": 350,
+        "objective": "regression"
+      }
+    },
+    {
+      "setting": "3. Tree Complexity",
+      "candidate": "Deep (depth=8, leaves=63)",
+      "val_mae": 46.358,
+      "val_rmse": 74.649,
+      "runtime_sec": 4.01,
+      "config": {
+        "history_days": null,
+        "lag_mode": "none",
+        "max_depth": 8,
+        "num_leaves": 63,
+        "min_child_samples": 10,
+        "learning_rate": 0.05,
+        "n_estimators": 350,
+        "objective": "regression"
+      }
+    },
+    {
+      "setting": "4. Learning Rate & Objective",
+      "candidate": "lr=0.03, trees=500 (L2)",
+      "val_mae": 46.956,
+      "val_rmse": 75.638,
+      "runtime_sec": 3.57,
+      "config": {
+        "history_days": null,
+        "lag_mode": "none",
+        "max_depth": 6,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "learning_rate": 0.03,
+        "n_estimators": 500,
+        "objective": "regression"
+      }
+    },
+    {
+      "setting": "4. Learning Rate & Objective",
+      "candidate": "lr=0.05, trees=350 (L2)",
+      "val_mae": 46.224,
+      "val_rmse": 73.98,
+      "runtime_sec": 2.65,
+      "config": {
+        "history_days": null,
+        "lag_mode": "none",
+        "max_depth": 6,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "learning_rate": 0.05,
+        "n_estimators": 350,
+        "objective": "regression"
+      }
+    },
+    {
+      "setting": "4. Learning Rate & Objective",
+      "candidate": "lr=0.05, trees=350 (Huber)",
+      "val_mae": 136.014,
+      "val_rmse": 173.882,
+      "runtime_sec": 2.68,
+      "config": {
+        "history_days": null,
+        "lag_mode": "none",
+        "max_depth": 6,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "learning_rate": 0.05,
+        "n_estimators": 350,
+        "objective": "huber"
+      }
+    },
+    {
+      "setting": "4. Learning Rate & Objective",
+      "candidate": "lr=0.10, trees=200 (L2)",
+      "val_mae": 44.561,
+      "val_rmse": 71.399,
+      "runtime_sec": 1.66,
+      "config": {
+        "history_days": null,
+        "lag_mode": "none",
+        "max_depth": 6,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "learning_rate": 0.1,
+        "n_estimators": 200,
+        "objective": "regression"
+      }
+    }
+  ],
+  "val_gbdt_comparison": [
+    {
+      "family": "lgbm",
+      "name": "Tuned LightGBM",
+      "val_mae": 44.561,
+      "val_rmse": 71.399
+    },
+    {
+      "family": "catboost",
+      "name": "CatBoost (Symmetric Trees)",
+      "val_mae": 49.282,
+      "val_rmse": 78.259,
+      "val_time": 9.1
+    }
+  ],
+  "selected_family": "lgbm"
+}
