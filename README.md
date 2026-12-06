@@ -11,7 +11,7 @@
 An end-to-end, leakage-proof **24-hour-ahead hourly demand forecasting and plain-language explainability console** built on the official UCI Bike Sharing dataset (Capital Bikeshare, Washington, D.C., 2011–2012). Designed for city bike-share operations staff who need to stage bikes at residential hubs and clear downtown docks **before** demand peaks — backed by exact TreeSHAP attributions, live counterfactual faithfulness verification, and a 6-model multi-paradigm CPU benchmark.
 
 - **🎥 Demo Video (4 min 40 sec, 1080p):** [Watch on YouTube](https://www.youtube.com/watch?v=Maw_kmqxNQo)
-- **📄 Explainability Methodology & Validation Write-Up:** [docs/explanation_method.md](docs/explanation_method.md)
+- **📄 Explainability Methodology & Validation Write-Up (1-Page PDF):** [docs/explanation_method.pdf](docs/explanation_method.pdf) *(Markdown: [docs/explanation_method.md](docs/explanation_method.md))*
 
 ---
 
