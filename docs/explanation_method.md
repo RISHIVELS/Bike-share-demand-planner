@@ -1,5 +1,7 @@
 # Explanation Methodology, Validation, and Limitations
 
+**Live App:** [https://bike-share-demand-planner-rap.streamlit.app/](https://bike-share-demand-planner-rap.streamlit.app/) · **GitHub:** [Bike-share-demand-planner](https://github.com/RISHIVELS/Bike-share-demand-planner) · **Demo Video (4:40):** [YouTube](https://www.youtube.com/watch?v=Maw_kmqxNQo)
+
 ## 1. Model-Faithful Explanation Method
 
 Operations staff do not trust black-box hourly numbers, nor do they understand internal feature names such as `hum` or `cnt_lag_168`. Our explanation engine derives every statement directly from the active model's mechanics and translates those signals into plain English with physical units (°C, % humidity, km/h wind speed).

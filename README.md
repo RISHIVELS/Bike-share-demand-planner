@@ -6,12 +6,14 @@
 ![Test MAE](https://img.shields.io/badge/28--Day%20Test%20MAE-35.85%20(--43.0%25)-16A34A)
 ![CPU Runtime](https://img.shields.io/badge/Full%20CPU%20Pipeline-4m%2012s-2563EB)
 ![Leakage](https://img.shields.io/badge/Future%20Leakage-Zero%20(11%20PM%20Cutoff)-0F172A)
+[![Live App](https://img.shields.io/badge/Live%20App-Streamlit%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://bike-share-demand-planner-rap.streamlit.app/)
 [![Demo Video](https://img.shields.io/badge/Demo%20Video-Watch%20on%20YouTube-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Maw_kmqxNQo)
 
 An end-to-end, leakage-proof **24-hour-ahead hourly demand forecasting and plain-language explainability console** built on the official UCI Bike Sharing dataset (Capital Bikeshare, Washington, D.C., 2011–2012). Designed for city bike-share operations staff who need to stage bikes at residential hubs and clear downtown docks **before** demand peaks — backed by exact TreeSHAP attributions, live counterfactual faithfulness verification, and a 6-model multi-paradigm CPU benchmark.
 
+- **🌐 Live Deployed App:** [https://bike-share-demand-planner-rap.streamlit.app/](https://bike-share-demand-planner-rap.streamlit.app/)
 - **🎥 Demo Video (4 min 40 sec, 1080p):** [Watch on YouTube](https://www.youtube.com/watch?v=Maw_kmqxNQo)
-- **📄 Explainability Methodology & Validation Write-Up (1-Page PDF):** [docs/explanation_method.pdf](docs/explanation_method.pdf) *(Markdown: [docs/explanation_method.md](docs/explanation_method.md))*
+- **📄 Explainability Methodology & Validation Brief (1-Page PDF):** [docs/Bike_Share_Demand_Planner_Brief.pdf](docs/Bike_Share_Demand_Planner_Brief.pdf) *(Markdown: [docs/explanation_method.md](docs/explanation_method.md))*
 
 ---
 
@@ -117,8 +119,9 @@ bike-share-demand-planner/
 │   ├── raw/hour.csv                  # Official UCI Bike Sharing hourly dataset
 │   └── processed/hourly_grid.parquet # Complete 17,544-hour causal grid
 ├── docs/
-│   ├── explanation_method.md         # ~1-page technical write-up on explainability, validation & limitations
-│   └── images/                       # Application screenshots embedded in this README
+│   ├── Bike_Share_Demand_Planner_Brief.pdf  # 1-page executive write-up PDF (method, validation & limitations)
+│   ├── explanation_method.md                # Markdown source of the technical write-up
+│   └── images/                              # Application screenshots embedded in this README
 ├── demo_video.mp4                    # Local copy of the 4m 40s 1080p demo video (also on YouTube)
 ├── pyproject.toml                    # Pytest configuration
 ├── requirements.txt                  # Pinned open-source Python dependencies
